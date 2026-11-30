@@ -1,0 +1,75 @@
+\RequirePackage{graphicx}
+\RequirePackage{adjustbox}
+
+\makeatletter
+\def\degreeyear#1{\gdef\@degreeyear{#1}}
+\def\degreemonth#1{\gdef\@degreemonth{#1}}
+\def\titleen#1{\gdef\@titleen{#1}}
+\def\degree#1{\gdef\@degree{#1}}
+\def\advisor#1#2{\gdef\@advisoryy{#1}\gdef\@advisorxx{#2}}
+\def\institute#1{\gdef\@institute{#1}}
+\def\mastering#1{\gdef\@mastering{#1}}
+\def\department#1{\gdef\@department{#1}}
+\def\university#1{\gdef\@university{#1}}
+\def\place#1{\gdef\@place{#1}}
+
+\renewcommand{\maketitle}{%
+    \clearpage
+    \pagenumbering{roman}%
+    \thispagestyle{empty}%
+    \begingroup
+    \setlength{\parindent}{0pt}%
+    \setlength{\parskip}{0pt}%
+    \renewcommand{\baselinestretch}{1}%
+    \normalfont\normalsize
+    % Un solo bloque indivisible, limitado al área disponible de la página.
+    \noindent
+    \begin{adjustbox}{max totalsize={\textwidth}{0.97\textheight},center}
+    \begin{minipage}{\textwidth}
+        \begin{minipage}[c]{0.18\textwidth}
+            \centering
+            \includegraphics[width=\linewidth]{logos/logounsis1.png}
+        \end{minipage}\hfill
+        \begin{minipage}[c]{0.78\textwidth}
+            \centering
+            {\Large\bfseries\@university\par}
+            \vspace{6pt}
+            \rule{\linewidth}{3pt}
+        \end{minipage}
+
+        \par\vspace{16pt}
+        \begin{minipage}[c]{0.08\textwidth}
+            \centering
+            \rule{1.2mm}{0.68\textheight}\hspace{1.5mm}%
+            \rule{1.8mm}{0.68\textheight}\hspace{1.5mm}%
+            \rule{1.2mm}{0.68\textheight}
+        \end{minipage}\hfill
+        \begin{minipage}[c]{0.88\textwidth}
+            \centering
+            {\Large\bfseries\@title\par}
+            \vspace{22pt}
+            {\large\bfseries T\hspace{2mm}E\hspace{2mm}S\hspace{2mm}I\hspace{2mm}S\par}
+            \vspace{8pt}
+            {\normalsize\bfseries
+                PARA OBTENER EL TÍTULO DE\par
+                LICENCIATURA EN INFORMÁTICA\par}
+            \vspace{22pt}
+            {\large\bfseries Presentan:\par}
+            \vspace{5pt}
+            {\large\bfseries\@author\par}
+            \vspace{22pt}
+            {\large\bfseries Bajo la dirección de:\par}
+            \vspace{5pt}
+            {\large\bfseries\@advisoryy\par}
+            {\large\bfseries\@advisorxx\par}
+            \vspace{24pt}
+            {\normalsize Miahuatlán de Porfirio Díaz, Oaxaca.\par
+                Diciembre de 2026\par}
+        \end{minipage}
+    \end{minipage}
+    \end{adjustbox}
+    \par
+    \endgroup
+    \clearpage
+}
+\makeatother

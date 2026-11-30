@@ -1,0 +1,17 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[1] Config.pm:331> INFO - Logfile is 'main.blg'
+[396] biber-MSWIN64:342> INFO - === 
+[510] Biber.pm:421> INFO - Reading 'main.bcf'
+[1017] Biber.pm:1002> INFO - Found 27 citekeys in bib section 0
+[1129] Biber.pm:4487> INFO - Processing section 0
+[1164] Biber.pm:4678> INFO - Looking for bibtex file 'bibliografia.bib' for section 0
+[1316] bibtex.pm:1713> INFO - LaTeX decoding ...
+[1494] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliografia.bib'
+[2156] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[2156] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[2156] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'es-ES'
+[2376] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[2376] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[2376] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'es-ES'
+[2510] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[2648] bbl.pm:779> INFO - Output to main.bbl

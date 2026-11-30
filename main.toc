@@ -1,0 +1,17 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{\numberline {1}Protocolo de investigación}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Antecedentes}{1}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Videojuegos y actividad física en adultos mayores}{1}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Retroalimentación háptica y entornos de ejercicios}{2}{subsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.1.3}Aprendizaje automático y personalización de ejercicios}{3}{subsection.1.1.3}%
+\contentsline {subsection}{\numberline {1.1.4}Aceptación tecnológica y experiencia emocional}{5}{section*.17}%
+\contentsline {subsection}{\numberline {1.1.5}Síntesis crítica y brecha de investigación}{6}{subsection.1.1.5}%
+\contentsline {section}{\numberline {1.2}Planteamiento del problema}{7}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Justificación}{10}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Objetivos}{13}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Objetivo general}{13}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Objetivos específicos}{13}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Hipótesis y variables}{14}{section*.56}%
+\contentsline {subsection}{\numberline {1.5.1}Hipótesis}{14}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Variables}{15}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Operacionalización}{16}{subsection.1.5.3}%

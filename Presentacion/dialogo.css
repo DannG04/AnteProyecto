@@ -1,0 +1,69 @@
+@font-face { font-family: "Montserrat"; font-weight: 400; src: url("assets/fonts/montserrat-400.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 600; src: url("assets/fonts/montserrat-600.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 700; src: url("assets/fonts/montserrat-700.woff2") format("woff2"); }
+
+:root { --cream: #f3e9da; --ink: #0b0a09; --muted: #5c5145; --brown: #6f5238; --serif: "Times New Roman", Times, serif; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+  background: #fff;
+  color: var(--ink);
+  font: 400 14.5px/1.5 "Montserrat", Arial, sans-serif;
+}
+
+.head {
+  background: url("assets/papel.jpg") center / cover no-repeat;
+  padding: 34px 36px 28px;
+  margin-bottom: 28px;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.head__org { font-family: var(--serif); font-weight: 700; font-size: 15px; display: inline-block; padding-bottom: 5px; border-bottom: 2px solid var(--ink); }
+h1 { font-family: var(--serif); font-size: 42px; line-height: 1.05; margin-top: 30px; }
+.head__sub { margin-top: 8px; }
+.head__who { margin-top: 18px; font-size: 13.5px; }
+
+section { margin-top: 24px; }
+h2 {
+  font-family: var(--serif);
+  font-size: 23px;
+  line-height: 1.1;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--ink);
+  break-after: avoid;
+}
+h2 span {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-right: 10px;
+  letter-spacing: 0.4px;
+}
+
+.turn { position: relative; padding-left: 78px; margin-top: 10px; break-inside: avoid; }
+.turn .tag { position: absolute; left: 0; top: 2px; }
+
+.tag {
+  display: inline-block;
+  width: 64px;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 20px;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.tag.d { background: var(--brown); color: #fff; }
+.tag.g { background: var(--cream); color: var(--ink); }
+
+@page { size: letter; margin: 18mm 16mm; }
+
+@media print {
+  body { max-width: none; padding: 0; }
+}

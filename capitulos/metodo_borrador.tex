@@ -1,0 +1,69 @@
+% Sección Método retirada del anteproyecto v2 el 19/11/2026 (se incluirá más adelante).
+% NO se compila. Para usarla: \input{capitulos/metodo_borrador} al final de capitulo1.tex.
+% =====================================================================
+%  SECCIÓN NUEVA (P-1, P-3, P-4, P-5, H-4 a H-18)
+% =====================================================================
+\begin{nuevo}
+\section{Método}
+\label{sec:metodo}
+
+\subsection{Diseño}
+
+Se trata de un estudio cuantitativo con diseño intrasujeto de medidas repetidas: cada participante realiza los ejercicios con ambos dispositivos. Para controlar los efectos de aprendizaje y de novedad se emplea un diseño cruzado de dos secuencias (Novint Falcon y después Phantom Omni, o a la inversa), y el orden se asigna al azar a cada participante mediante bloques balanceados, de modo que la mitad de la muestra comience con cada dispositivo. El efecto del orden se incorpora en el análisis.
+
+\subsection{Participantes}
+
+\textbf{Criterios de inclusión:} tener 60 años o más; residir en Miahuatlán de Porfirio Díaz; conservar la movilidad funcional de al menos una extremidad superior; contar con visión suficiente para ver la pantalla, con lentes si los usa; y otorgar su consentimiento informado.
+
+\textbf{Criterios de exclusión:} puntuación menor que 18 en la Evaluación Cognitiva de Montreal \parencite{Nasreddine2005}, indicativa de deterioro moderado o severo; contraindicación médica para el ejercicio identificada con el PAR-Q+ \parencite{Warburton2011}; lesión o dolor agudo en hombro, codo o muñeca; y epilepsia fotosensible. El punto de corte de la Evaluación Cognitiva de Montreal se revisará con el asesor y el profesional de la salud del proyecto.
+
+\textbf{Criterios de eliminación:} retiro voluntario, inasistencia a más de una sesión con un dispositivo o aparición de molestias que obliguen a suspender el ejercicio.
+
+\textbf{Tamaño de muestra.} Para detectar un efecto mediano ($d_z = 0.5$) con una prueba $t$ pareada bilateral, $\alpha = 0.05$ y potencia de 0.80, se requieren 34 participantes (potencia calculada de 0.808 con la distribución $t$ no central). Si se emplea la prueba de Wilcoxon, cuya eficiencia relativa asintótica es de 0.955, se requieren alrededor de 36. Se reclutarán 40 personas para prever un abandono cercano al 15\,\%. Con la corrección de Holm, en el caso más exigente ($\alpha = 0.05/7$) esta muestra detecta efectos de $d_z \geq 0.65$; esta limitación se declarará al interpretar los resultados.
+
+\textbf{Reclutamiento.} El muestreo será no probabilístico por conveniencia, mediante invitación en grupos y espacios donde se reúnen adultos mayores del municipio [por definir con el contexto local: véase PL-1 y PL-2].
+
+\subsection{Instrumentos}
+
+\begin{itemize}
+    \item \textbf{Instrumento derivado del H-TAM.} Unos tres reactivos por cada uno de los siete factores seleccionados, con escala de cinco puntos acompañada de apoyos visuales y aplicación oral, considerando la baja escolaridad o el deterioro cognitivo leve de algunos participantes. Se construirá y validará en tres pasos: \textit{a})~juicio de al menos cinco expertos, con índice de validez de contenido igual o mayor que 0.80 \parencite{Lynn1986}; \textit{b})~prueba de comprensión mediante entrevistas cognitivas con cinco a ocho adultos mayores que no participarán en el estudio principal; y \textit{c})~piloto para estimar la confiabilidad por factor, con omega o alfa ordinal igual o mayor que 0.70 como criterio.
+    \item \textbf{Escala de usabilidad SUS} en su versión en español \parencite{Brooke1996,SevillaGonzalez2020}: diez reactivos, de 0 a 100 puntos, como medida de anclaje.
+    \item \textbf{Self-Assessment Manikin (SAM)} \parencite{BradleyLang1994}: escala pictórica de valencia y activación, de 1 a 9, aplicada al terminar cada sesión.
+    \item \textbf{Guía de observación} de las emociones expresadas (frustración, disfrute, ansiedad, confianza) durante la sesión.
+    \item \textbf{Registro de molestias} posterior a la sesión: fatiga percibida con la escala de Borg CR-10 \parencite{Borg1982}, dolor con una escala visual analógica de 0 a 10 y presencia o ausencia de mareo.
+    \item \textbf{Cuestionario inicial} de datos sociodemográficos y experiencia tecnológica previa (frecuencia de uso de teléfono, computadora y videojuegos).
+    \item \textbf{Registros de la plataforma:} ejercicios completados, tiempo, errores, trayectorias, fuerzas y nivel de dificultad por ejercicio y sesión.
+\end{itemize}
+
+\subsection{Procedimiento}
+
+\begin{enumerate}
+    \item Tamizaje (Evaluación Cognitiva de Montreal y PAR-Q+), consentimiento informado y cuestionario inicial.
+    \item Asignación aleatoria del orden de los dispositivos.
+    \item Con el primer dispositivo, tres sesiones de unos 25 minutos ---una de familiarización y dos de ejercicio---, con dos o tres días entre sesiones. Al terminar cada sesión se aplican el SAM y el registro de molestias; al terminar la tercera, el instrumento derivado del H-TAM y la escala SUS.
+    \item Una semana de descanso.
+    \item Las mismas tres sesiones con el segundo dispositivo, con los mismos instrumentos.
+\end{enumerate}
+
+Cada participante asiste a seis sesiones en un periodo de cuatro a cinco semanas. Las sesiones se realizan en posición sentada, con la supervisión de un profesional de la salud o de la actividad física.
+
+\textbf{Asignación y equivalencia de la dificultad.} Cada nivel se define con parámetros relativos al dispositivo: la amplitud del movimiento como porcentaje del espacio de trabajo, la fuerza como porcentaje de la fuerza máxima continua y el mismo tiempo límite. Antes del estudio, un piloto técnico verificará que las tasas de éxito y los tiempos por nivel sean comparables entre dispositivos, con una diferencia menor del 10\,\%. Durante el estudio, el nivel de cada sesión lo asigna un protocolo escrito de reglas fijas, idéntico para ambos dispositivos, a partir del desempeño de la sesión anterior. De este modo, la dificultad no depende del modelo de aprendizaje automático ni contamina la comparación entre dispositivos.
+
+\subsection{Componente de aprendizaje automático}
+
+El componente es exploratorio y se evalúa fuera de línea, después de las sesiones, porque con unas decenas de participantes no se justifica un modelo complejo ni su uso en tiempo real. Dos evaluadores con formación en rehabilitación o en actividad física revisan, de forma independiente, el desempeño de cada sesión y registran el nivel que recomendarían para la siguiente; su acuerdo se mide con kappa ponderado \parencite{Cohen1968}, y los desacuerdos se resuelven por consenso para obtener la etiqueta de referencia. Con las características de los registros de la plataforma se entrenan modelos sencillos (regresión logística ordinal, árbol de decisión y bosque aleatorio), validados dejando fuera a un participante por vez, de modo que los datos de validación provengan siempre de personas no usadas en el entrenamiento. La concordancia del modelo y la del protocolo de reglas fijas con la etiqueta de los evaluadores se comparan mediante kappa ponderado, con intervalos de confianza por remuestreo (\textit{bootstrap}).
+
+\subsection{Análisis de datos}
+
+Se describirán las variables con medidas de tendencia central y dispersión. Para cada factor seleccionado se comparará la puntuación entre dispositivos con la prueba $t$ pareada o, si las diferencias no siguen una distribución normal (prueba de Shapiro-Wilk), con la prueba de rangos con signo de Wilcoxon, con $\alpha = 0.05$ y corrección de Holm, y se reportarán tamaños del efecto ($d_z$ o $r$). Un modelo lineal mixto, con el participante como efecto aleatorio, permitirá incorporar el dispositivo, el orden, el periodo, la experiencia tecnológica previa y el nivel de dificultad aplicado. La coherencia del instrumento derivado del H-TAM se examinará con la correlación de Spearman entre la facilidad de uso percibida y la puntuación SUS. La experiencia emocional, el desempeño y las molestias se describirán y compararán entre dispositivos con la prueba de Wilcoxon.
+
+\subsection{Consideraciones éticas y de seguridad}
+
+El estudio se apega a la Declaración de Helsinki \parencite{AMM2024} y al Reglamento de la Ley General de Salud en Materia de Investigación para la Salud \parencite{ReglamentoLGS}; por consistir en ejercicio moderado y cuestionarios, se considera una investigación de riesgo mínimo. El protocolo se someterá al comité de ética en investigación [por definir: nombre del comité y fecha de solicitud] antes de iniciar el reclutamiento.
+
+\begin{itemize}
+    \item \textbf{Consentimiento informado:} se leerá en voz alta, con lenguaje sencillo; si el participante no sabe leer, firmará un testigo. Se informará que la participación es voluntaria y que puede retirarse en cualquier momento sin consecuencias.
+    \item \textbf{Confidencialidad:} los datos se identificarán con códigos, se resguardarán cifrados y solo tendrá acceso a ellos el equipo de investigación; los resultados se publicarán de forma agregada.
+    \item \textbf{Seguridad:} tamizaje previo con el PAR-Q+; sesiones en posición sentada y supervisadas por un profesional de la salud o de la actividad física; fuerzas limitadas por software por debajo del máximo de cada dispositivo; pausas programadas; y suspensión inmediata de la sesión ante dolor, mareo o fatiga de 7 o más en la escala de Borg CR-10.
+\end{itemize}
+\end{nuevo}

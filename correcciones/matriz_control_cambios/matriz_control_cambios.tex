@@ -1,0 +1,511 @@
+% =====================================================================
+%  MATRIZ DE CONTROL DE CAMBIOS DEL ANTEPROYECTO DE TESIS
+%  Compilar con pdfLaTeX (dos veces si la tabla ocupa varias páginas).
+%
+%  Argumentos de \observacion:
+%   {Núm.}{Sección}{Observación del profesor}{Acción realizada}
+%   {Ubicación en la nueva versión}{Estado}{Justificación}{Validación}
+%  Estado: \Atendida  \Parcial  \NoAtendida  \Pendiente
+%
+%  NOTA: las filas P-1, P-2 y P-3 se dedujeron de los pasos 1 a 3 de
+%  "Siguientes pasos" del reporte, porque la tabla de observaciones
+%  prioritarias solo incluye las numeradas 4, 5 y 6.
+%  Las filas con Estado vacío {} aún no se atienden.
+%  Las filas S-1 a S-6 corresponden a la segunda revisión (versión 3);
+%  esos cambios se resaltan en azul en el anteproyecto.
+% =====================================================================
+\documentclass[10pt]{article}
+\usepackage{matrizcambios}
+
+% ---------------------------------------------------------------------
+%  1. DATOS DE IDENTIFICACIÓN
+% ---------------------------------------------------------------------
+\TituloProyecto{Aceptación de dos dispositivos hápticos en juegos de ejercicio para la extremidad superior en adultos mayores de Miahuatlán de Porfirio Díaz: comparación con el modelo H-TAM}
+\Tesistas{Daniel González Ruiz; Gael Eduardo García Pinacho}
+\Asesores{Dr. Alejandro Jarillo Silva; Dr. Juan Daniel Ramírez Zamora}
+\AsesorValida{Dr. Alejandro Jarillo Silva}
+\Profesor{Dr. Alejandro Jarillo Silva}
+\VersionRevisada{Versión 1, reporte del 14 de noviembre de 2026; versión 2, segunda revisión (filas S-1 a S-6)}
+\VersionEntregada{Versión 3, 26 de noviembre de 2026 (cambios de la versión 3 resaltados en azul)}
+\TotalObservaciones{74}
+
+\begin{document}
+
+\EncabezadoMatriz
+\DatosIdentificacion
+
+\begin{matriz}
+% ===================== PRIORITARIAS =====================
+\observacion{P-1}{Prioritaria}
+  {Redactar las consideraciones éticas y de seguridad e iniciar el trámite ante el comité. (Deducida del paso 1 de ``Siguientes pasos''.)}
+  {--}
+  {--}
+  {\Pendiente}{Faltan las consideraciones éticas y de seguridad (consentimiento informado leído en voz alta, confidencialidad, tamizaje PAR-Q+, supervisión y criterios de suspensión) e iniciar el trámite ante el comité de ética. Fecha compromiso: [por definir].}{}
+
+\observacion{P-2}{Prioritaria}
+  {Decidir los factores del H-TAM que se medirán y planear la construcción y validación del instrumento. (Deducida del paso 2 de ``Siguientes pasos''.)}
+  {Se seleccionaron siete factores dependientes del dispositivo: facilidad de uso percibida, complejidad, utilidad percibida, beneficios percibidos, conveniencia, confianza y ventaja relativa. Se agregó el objetivo específico 2: construir y validar el instrumento mediante juicio de expertos, prueba de comprensión con adultos mayores y estimación de su confiabilidad. Ver H-1 a H-3 y O-7.}
+  {Secciones 1.4.2 (objetivo 2) y 1.5.1}
+  {\Parcial}{Faltan los criterios de construcción y validación (número de jueces, índice de validez de contenido, entrevistas cognitivas, confiabilidad). Fecha compromiso: [por definir].}{}
+
+\observacion{P-3}{Prioritaria}
+  {Especificar el diseño: orden, sesiones, criterios de inclusión, tamaño de muestra y análisis. (Deducida del paso 3 de ``Siguientes pasos''.)}
+  {Se nombró el diseño como de medidas repetidas (los mismos participantes usan ambos dispositivos). Se especificaron el orden aleatorio por bloques balanceados (ver H-7) y el análisis: $t$ pareada o Wilcoxon por factor, corrección de Holm y modelo lineal mixto (ver H-11).}
+  {Secciones 1.5.1 y 1.5.2}
+  {\Parcial}{Faltan las sesiones (ver H-8), los criterios de inclusión (ver H-10) y el tamaño de muestra (ver H-9). Fecha compromiso: [por definir].}{}
+
+\observacion{P-4}{Prioritaria}
+  {La inteligencia artificial está en el título y fuera de la hipótesis: el objetivo 2 no tiene hipótesis; no se sabe quién fija la dificultad ni con qué datos se entrena.}
+  {Se retiró la IA del título (ver T-1). Se definió su peso en el proyecto: el componente es exploratorio, se evalúa fuera de línea con las recomendaciones de dos evaluadores y aparece como objetivo específico 5. Se formularon H$_{1,\mathrm{AA}}$ y H$_{0,\mathrm{AA}}$ (ver H-14). Se estableció que durante las sesiones la dificultad la fija un protocolo escrito de reglas fijas, idéntico para ambos dispositivos (ver H-12), y que el modelo se entrena con los registros de desempeño de la plataforma etiquetados por los dos evaluadores (ver H-15).}
+  {Secciones 1.1.3 (último párrafo), 1.4.2 (objetivo 5), 1.5.1 y 1.5.2}
+  {\Atendida}{--}{}
+
+\observacion{P-5}{Prioritaria}
+  {Las emociones y el desempeño se anuncian y no se miden; agregar medidas de experiencia emocional, desempeño y molestias.}
+  {Se agregaron como variables y se definieron sus instrumentos: experiencia emocional con el Self-Assessment Manikin (valencia y activación) y una guía de observación; desempeño con los registros de la plataforma (ejercicios completados, tiempo, errores); y molestias con Borg CR-10, escala visual analógica de dolor y presencia de mareo. Se agregó el objetivo específico 4.}
+  {Secciones 1.4.2 (objetivo 4), 1.5.2 y 1.5.3 (Tabla 1)}
+  {\Atendida}{--}{}
+
+\observacion{P-6}{Prioritaria}
+  {La relevancia práctica no está demostrada: no hay datos de Miahuatlán, no se dice quién usaría los dispositivos y su disponibilidad comercial es dudosa.}
+  {Se agregaron los datos de población del municipio (PL-1), se verificó la situación comercial de los equipos y se reformuló la utilidad como la comparación de dos tipos de interacción háptica (PL-3), y se agregó un párrafo de viabilidad (J-1), con el préstamo del Phantom Omni por parte del asesor. Se definió el perfil del usuario institucional y la forma de involucrarlo durante el reclutamiento (PL-2).}
+  {Secciones 1.2 y 1.3}
+  {\Parcial}
+  {Falta confirmar una institución concreta como usuario institucional y documentar los servicios y espacios locales para adultos mayores (PL-1). Fecha compromiso: [por definir].}{}
+
+% ===================== TÍTULO =====================
+\observacion{T-1}{Título}
+  {El título es largo, no dice que se comparan dos dispositivos, destaca la IA (exploratoria) y antepone el instrumento al objeto.}
+  {\textbf{Antes:} ``Evaluación con el modelo H-TAM de dispositivos hápticos en exergaming con ejercicios personalizados mediante inteligencia artificial en adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca''\newline
+   \textbf{Después:} ``Aceptación de dos dispositivos hápticos en juegos de ejercicio para la extremidad superior en adultos mayores de Miahuatlán de Porfirio Díaz: comparación con el modelo H-TAM'' (primera redacción sugerida en el reporte).}
+  {Portada}
+  {\Atendida}{--}{}
+
+% ===================== ANTECEDENTES =====================
+\observacion{A-1}{Antecedentes}
+  {La primera línea (videojuegos y actividad física) descansa en una sola revisión; incorporar revisiones sistemáticas y metaanálisis.}
+  {Se agregaron dos metaanálisis: Hai et al.\ (2022), con 48 estudios (función física $g = 0.43$; equilibrio $g = 0.59$), y Chen et al.\ (2023), con 12 ensayos aleatorizados sin diferencias frente al ejercicio convencional. Se concluyó que los exergames ofrecen beneficios comparables a los del ejercicio convencional, lo que justifica estudiar su aceptación.}
+  {Sección 1.1.1}
+  {\Atendida}{Volumen, número y páginas completados en la versión 3 (ver S-3).}{}
+
+\observacion{A-2}{Antecedentes}
+  {Falta la comparación entre dispositivos: ningún estudio contrasta el Novint Falcon y el Phantom Omni.}
+  {Se agregó Vanacken et al.\ (2010), que compararon el Novint Falcon con un Phantom Premium en una tarea de Fitts. Se declaró que en las fuentes revisadas no se encontró una comparación Falcon--Omni con adultos mayores y que esa ausencia es el antecedente faltante más directo de la hipótesis.}
+  {Sección 1.1.2}
+  {\Atendida}{--}{}
+
+\observacion{A-3}{Antecedentes}
+  {Falta la háptica con adultos mayores; buscar estudios con usuarios de la edad de interés.}
+  {Se agregaron Ramírez-Fernández et al.\ (2015), que usaron el Novint Falcon con adultos mayores en México (mayor precisión, menor carga mental y preferencia por el dispositivo), y Marchal-Crespo y Reinkensmeyer (2008), sobre guía háptica, envejecimiento y aprendizaje motor.}
+  {Sección 1.1.2}
+  {\Atendida}{--}{}
+
+\observacion{A-4}{Antecedentes}
+  {Falta la literatura de aceptación tecnológica (modelos habituales y STAM de Chen y Chan, 2014); sin ella no se justifica la elección del H-TAM.}
+  {Se agregó un párrafo sobre TAM (Davis, 1989), UTAUT (Venkatesh et al., 2003), la revisión de modelos TAM en personas mayores (Murciano-Hueso et al., 2022) y el STAM (Chen y Chan, 2014), y se situó el H-TAM respecto a ellos. Ver J-3.}
+  {Sección 1.1.4}
+  {\Atendida}{--}{}
+
+\observacion{A-5}{Antecedentes}
+  {Falta la aceptación de juegos de ejercicio: estudios que aplican modelos de aceptación a exergames en adultos mayores.}
+  {Se agregó Qiu y Luximon (2025), que ampliaron la UTAUT con la seguridad física percibida y la postura en 40 adultos mayores que jugaron un exergame inmersivo sentados o de pie; se presenta como antecedente de método.}
+  {Sección 1.1.4}
+  {\Atendida}{--}{}
+
+\observacion{A-6}{Antecedentes}
+  {Las dos citas textuales del estudio de San Jerónimo Yahuiche son de poca pertinencia; basta una oración parafraseada.}
+  {Se eliminaron la cita textual sobre la prevalencia y la cita en bloque sobre artesanías y reserva cognitiva. Se sustituyeron por una oración parafraseada: ``Muñoz-Ortiz et al.\ (2025) evaluaron a 51 adultos mayores de San Jerónimo Yahuiche\ldots; el 45.1\,\% presentó deterioro cognitivo leve y no se encontró relación directa entre ambas variables''.}
+  {Sección 1.1.4}
+  {\Atendida}{--}{}
+
+\observacion{A-7}{Antecedentes}
+  {Búsqueda no documentada: se menciona ``la revisión de fuentes del proyecto'' sin bases, términos ni criterios.}
+  {\textbf{Antes:} ``La selección retoma las investigaciones identificadas en la revisión de fuentes del proyecto\ldots''\newline
+   \textbf{Después:} se indican las bases (Scopus, PubMed, IEEE Xplore, SciELO, Google Académico), los términos de búsqueda en español e inglés, el periodo (2018--2026, más estudios anteriores que son antecedente directo de un dispositivo o de un modelo) y los criterios de inclusión y exclusión.}
+  {Sección 1.1, párrafo inicial}
+  {\Atendida}{--}{}
+
+\observacion{A-8}{Antecedentes}
+  {Concepto de exergaming: los movimientos con un dispositivo háptico de escritorio son de pequeña amplitud y en posición sentada; justificar el término o sustituirlo.}
+  {Se conservó el término y se acotó. Se definió en la primera mención como ``juegos de ejercicio: videojuegos cuya forma principal de interacción es la actividad física'' y se agregó: ``En este proyecto el término exergaming se usa en sentido restringido: los ejercicios se realizan en posición sentada, con movimientos de pequeña amplitud de la extremidad superior al manipular un dispositivo háptico de escritorio, dentro de un entorno virtual con formato de juego''.}
+  {Sección 1.1.5}
+  {\Atendida}{--}{}
+
+% ===================== PLANTEAMIENTO =====================
+\observacion{PL-1}{Planteamiento}
+  {Sin datos de Miahuatlán: población de adultos mayores, servicios de rehabilitación o actividad física, espacios donde se reúnen.}
+  {Se agregó: ``Miahuatlán de Porfirio Díaz\ldots contaba en 2020 con 50\,375 habitantes, de los cuales alrededor de 5\,561 (11.0\,\%) eran adultos mayores'' (INEGI, 2021).}
+  {Sección 1.2, segundo párrafo}
+  {\Parcial}
+  {Falta verificar en los tabulados del Censo 2020 el grupo de edad de la cifra y documentar los servicios de rehabilitación o actividad física y los espacios donde se reúnen los adultos mayores. Fecha compromiso: [por definir].}{}
+
+\observacion{PL-2}{Planteamiento}
+  {Usuario institucional ausente: quién adquiriría y operaría un dispositivo háptico en la región.}
+  {Se definió el perfil del usuario institucional: instituciones que ofrecen o podrían ofrecer actividad física supervisada a adultos mayores de la región (Sistema DIF municipal, grupos y espacios de atención a adultos mayores, centros de salud con servicios de rehabilitación y la Universidad de la Sierra Sur mediante sus programas de vinculación), que son quienes podrían adquirir, operar y supervisar un dispositivo háptico. Se estableció que durante el reclutamiento se contactará a estas instituciones para conocer sus condiciones de espacio, personal y recursos, y ajustar a ellas las recomendaciones del objetivo específico 6.}
+  {Sección 1.2, segundo párrafo}
+  {\Parcial}
+  {Falta confirmar una institución concreta mediante un acercamiento formal (plática u oficio). Fecha compromiso: [por definir].}{}
+
+\observacion{PL-3}{Planteamiento}
+  {Disponibilidad de los equipos: verificar su situación comercial; si alguno está descontinuado, reformular la utilidad como comparación de dos tipos de interacción.}
+  {Se verificó que ninguno se fabrica en su versión original: el Falcon se consigue sobre todo de segunda mano y el Phantom Omni dejó de comercializarse; el estudio usará un Phantom Omni original obtenido en préstamo. Se reformuló la utilidad como comparación de dos tipos de interacción háptica (dispositivo paralelo de consumo frente a brazo serial profesional), cuyos resultados orientan la elección de equipos equivalentes; se ajustó la justificación tecnológica en el mismo sentido. En la versión 3 se agregó el 3D Systems Touch como equivalente comercial del Omni (ver S-1).}
+  {Secciones 1.2 y 1.3 (dimensión tecnológica)}
+  {\Atendida}{--}{}
+
+\observacion{PL-4}{Planteamiento}
+  {Uso de internet como indicador: si se emplea como aproximación a la familiaridad tecnológica, decirlo.}
+  {Se agregó: ``Aunque los ejercicios de este proyecto no requieren conexión, el uso de internet se emplea aquí como aproximación a la familiaridad de esta población con las tecnologías digitales''.}
+  {Sección 1.2, primer párrafo}
+  {\Atendida}{--}{}
+
+\observacion{PL-5}{Planteamiento}
+  {Dato trasladado: el 45.1\,\% de deterioro cognitivo leve proviene de 51 personas de otra región y se usa para afirmar que las condiciones ``se acentúan''.}
+  {\textbf{Antes:} ``En Oaxaca estas condiciones se acentúan\ldots; además, en una comunidad rural del estado se reportó deterioro cognitivo leve en el 45.1\,\%\ldots''\newline
+   \textbf{Después:} ``En Oaxaca esa familiaridad es menor\ldots Además, aunque no puede generalizarse, la proporción de deterioro cognitivo leve reportada en una comunidad rural del estado advierte sobre la necesidad de adaptar las instrucciones y los instrumentos a esta población''.}
+  {Sección 1.2, segundo párrafo}
+  {\Atendida}{--}{}
+
+\observacion{PL-6}{Planteamiento}
+  {Problema formulado como oportunidad (``resulta pertinente valorar\ldots'' describe el estudio, no la situación problemática).}
+  {\textbf{Antes:} ``\ldots por lo que resulta pertinente valorar si un dispositivo háptico de menor costo\ldots recibe una valoración similar a la de uno de mayor fidelidad''.\newline
+   \textbf{Después:} ``\ldots no se cuenta con evidencia sobre qué tecnologías de ejercicio aceptan los adultos mayores ni sobre cómo influye en esa aceptación la forma de interacción del dispositivo. Quienes busquen incorporar dispositivos hápticos en programas de ejercicio carecen de información para elegir entre un equipo de menor costo\ldots y uno de mayor fidelidad''.\newline
+   Se reformuló la pregunta de investigación:\newline
+   \textbf{Antes:} ``¿Qué diferencias existen en los factores del modelo H-TAM en adultos mayores de Miahuatlán\ldots al practicar exergaming con el Novint Falcon y el Phantom Omni durante 2026-2027?''\newline
+   \textbf{Después:} ``¿Qué diferencias existen en la aceptación inicial, medida por los factores del modelo H-TAM, entre el Novint Falcon y el Phantom Omni en adultos mayores de Miahuatlán de Porfirio Díaz que realizan ejercicios de la extremidad superior en un entorno virtual durante 2026--2027?''}
+  {Sección 1.2, segundo y último párrafos}
+  {\Atendida}{--}{}
+
+\observacion{PL-7}{Planteamiento}
+  {Adopción frente a aceptación: con pocas sesiones se mide la aceptación inicial; ajustar el término en todo el documento.}
+  {Se agregó la definición: ``la aceptación inicial se entiende como la valoración que el adulto mayor hace de un dispositivo después de usarlo en sesiones guiadas, expresada en los factores seleccionados del H-TAM. Se distingue de la adopción, que implica un uso sostenido en el tiempo y que este estudio no mide''.\newline
+   Se sustituyó ``adopción'' (y ``valoración'' cuando se usaba como sinónimo) por ``aceptación'' o ``aceptación inicial'' en antecedentes, planteamiento y justificación; la subsección 1.1.4 se renombró ``Aceptación tecnológica y experiencia emocional''.}
+  {Secciones 1.1, 1.2 y 1.3}
+  {\Atendida}{--}{}
+
+\observacion{PL-8}{Planteamiento}
+  {Cifras por verificar: confirmar en las fuentes los datos de la Encuesta Intercensal y de la ENDUTIH.}
+  {--}{Sección 1.2}
+  {\Pendiente}
+  {Los tesistas deben cotejar cada cifra (19.2 millones, 14.7\,\%, 57.8\,\%, 30.3\,\%, 86.1\,\%, 78.6\,\%, 64.0\,\%) con la página correspondiente de INEGI (2026a, 2026b). Fecha compromiso: [por definir].}{}
+
+% ===================== JUSTIFICACIÓN =====================
+\observacion{J-1}{Justificación}
+  {Viabilidad: faltan disponibilidad de los dispositivos, compatibilidad de controladores, lugar de las sesiones, traslado y acompañamiento de un profesional de la salud.}
+  {Se agregó el párrafo de viabilidad: el equipo dispone de un Novint Falcon; el Phantom Omni será facilitado en préstamo por el Dr. Juan Daniel Ramírez Zamora, asesor del proyecto, única vía prevista. Se identificaron los riesgos de compatibilidad (conexión FireWire del Omni; kit de desarrollo antiguo del Falcon) y su verificación como primera actividad técnica. En la versión 3 se precisó que el equipo prestado es un Omni FireWire (ver S-2) y se agregó la estimación de la logística de las sesiones (ver S-5).}
+  {Sección 1.3, párrafo ``Viabilidad''}
+  {\Parcial}
+  {Quedan [por definir] el lugar de las sesiones, el traslado de participantes o equipos y el profesional de la salud que acompañará las sesiones.}{}
+
+\observacion{J-2}{Justificación}
+  {Beneficio a los participantes: ``ejercicios ajustados a sus capacidades'' supone que el módulo funcionará; formularlo como condición del estudio.}
+  {\textbf{Antes:} ``\ldots una experiencia guiada con dispositivos hápticos y ejercicios ajustados a sus capacidades''.\newline
+   \textbf{Después:} ``\ldots una experiencia guiada con dispositivos hápticos, con ejercicios configurados para sus capacidades; que esa configuración resulte adecuada es una condición que el estudio verificará, no un beneficio asegurado''.}
+  {Sección 1.3, dimensión social}
+  {\Atendida}{--}{}
+
+\observacion{J-3}{Justificación}
+  {Elección del modelo: justificar por qué el H-TAM y no un modelo con escala validada.}
+  {Se agregó la justificación: a diferencia del TAM y la UTAUT, el H-TAM se desarrolló con adultos mayores y, a diferencia del STAM, se orienta a tecnologías de salud; incluye factores pertinentes (beneficios percibidos, conveniencia, confianza). Se sopesó su falta de escala: ninguno de los modelos tiene un instrumento validado en español para adultos mayores mexicanos, y la desventaja se atiende con la validación propia (objetivo 2) y la escala SUS como anclaje.}
+  {Sección 1.3, dimensión metodológica}
+  {\Atendida}{--}{}
+
+% ===================== OBJETIVOS =====================
+\observacion{O-1}{Objetivos}
+  {Objetivo general: omite la plataforma (aporte disciplinar) y usa todos los factores.}
+  {\textbf{Antes:} ``Comparar los factores del modelo H-TAM en adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca, al practicar exergaming con el Novint Falcon y el Phantom Omni, durante el periodo 2026-2027''.\newline
+   \textbf{Después:} ``Desarrollar una plataforma de ejercicios para la extremidad superior compatible con el Novint Falcon y el Phantom Omni, y comparar la aceptación inicial de ambos dispositivos en adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca, durante 2026--2027''.}
+  {Sección 1.4.1}
+  {\Atendida}{--}{}
+
+\observacion{O-2}{Objetivos}
+  {Objetivo específico 1: no incluye la plataforma ni cómo se comprobará la equivalencia de niveles.}
+  {\textbf{Antes:} ``Diseñar un conjunto de ejercicios para la extremidad superior con niveles de dificultad equivalentes en el Novint Falcon y el Phantom Omni, adecuados a las capacidades de adultos mayores''.\newline
+   \textbf{Después:} ``Implementar la plataforma y un conjunto de ejercicios para la extremidad superior operables en el Novint Falcon y el Phantom Omni, y verificar la equivalencia de sus niveles de dificultad mediante parámetros normalizados al espacio de trabajo y a la fuerza de cada dispositivo, y un piloto técnico con tasas de éxito y tiempos comparables''.}
+  {Sección 1.4.2 (objetivo 1)}
+  {\Atendida}{--}{}
+
+\observacion{O-3}{Objetivos}
+  {Objetivo específico 2: un solo evaluador; usar al menos dos y reportar su acuerdo.}
+  {\textbf{Antes:} ``\ldots con las recomendaciones de dificultad de un evaluador\ldots''\newline
+   \textbf{Después (objetivo 5):} ``Evaluar, de forma exploratoria y fuera de línea, la concordancia de un modelo de aprendizaje automático con las recomendaciones de dificultad de dos evaluadores, frente a la de una referencia de reglas fijas, mediante validación con participantes independientes''.\newline
+  }
+  {Sección 1.4.2 (objetivo 5)}
+  {\Atendida}{--}{}
+
+\observacion{O-4}{Objetivos}
+  {Objetivo específico 3: el instrumento no existe; dividir en construir y validar el instrumento, y medir con él.}
+  {Se dividió en dos objetivos: el 2 (construir y validar el instrumento; ver O-7) y el 3 (medir y comparar).\newline
+   \textbf{Antes:} ``Medir los factores del H-TAM en los participantes después de practicar exergaming con cada dispositivo, mediante un instrumento derivado del modelo y adaptado a adultos mayores''.\newline
+   \textbf{Después (objetivo 3):} ``Medir y comparar los factores seleccionados del H-TAM y la usabilidad percibida tras el uso de cada dispositivo, considerando el orden de uso, la experiencia tecnológica previa y los niveles de dificultad aplicados''.}
+  {Sección 1.4.2 (objetivos 2 y 3)}
+  {\Atendida}{--}{}
+
+\observacion{O-5}{Objetivos}
+  {Objetivo específico 4: agregar el orden de uso como factor.}
+  {El antiguo objetivo 4 (analizar diferencias) se fusionó con la medición en el nuevo objetivo 3, que incluye ``el orden de uso''.}
+  {Sección 1.4.2 (objetivo 3)}
+  {\Atendida}{--}{}
+
+\observacion{O-6}{Objetivos}
+  {Objetivo específico 5: adecuado como producto; sin cambio.}
+  {Se conservó sin cambios; pasó a ser el objetivo 6.}
+  {Sección 1.4.2 (objetivo 6)}
+  {\Atendida}{--}{}
+
+\observacion{O-7}{Objetivos}
+  {Objetivo faltante: construcción y validación del instrumento (juicio de expertos, prueba de comprensión, confiabilidad).}
+  {Se agregó el objetivo 2: ``Construir y validar un instrumento derivado del H-TAM para los siete factores seleccionados, mediante juicio de expertos, prueba de comprensión con adultos mayores y estimación de su confiabilidad''.}
+  {Sección 1.4.2 (objetivo 2)}
+  {\Atendida}{--}{}
+
+\observacion{O-8}{Objetivos}
+  {Objetivo faltante: experiencia emocional, desempeño y molestias registrados durante las sesiones.}
+  {Se agregó el objetivo 4: ``Registrar y comparar el desempeño, la experiencia emocional y las molestias de los participantes durante las sesiones con cada dispositivo''. Ver P-5.}
+  {Sección 1.4.2 (objetivo 4)}
+  {\Atendida}{--}{}
+
+% ===================== HIPÓTESIS Y VARIABLES =====================
+\observacion{H-1}{Hipótesis}
+  {Puntuación global discutible: promediar quince factores heterogéneos supone un mismo constructo.}
+  {Se eliminó la puntuación global. Se agregó la justificación: ``el modelo no afirma que midan un mismo constructo''.\newline
+   \textbf{Antes (H$_1$):} ``La puntuación global de los factores del modelo H-TAM\ldots difiere según el dispositivo háptico\ldots''\newline
+   \textbf{Después (H$_1$):} ``Para cada factor seleccionado del modelo H-TAM, la puntuación de los adultos mayores de Miahuatlán de Porfirio Díaz difiere según el dispositivo háptico, Novint Falcon o Phantom Omni, con el que realizan los ejercicios de la extremidad superior''. H$_0$ se reformuló en paralelo.}
+  {Sección 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-2}{Hipótesis}
+  {Factores insensibles al dispositivo (privacidad, norma subjetiva, necesidad para otros, disposición a seguir consejos) diluyen las diferencias.}
+  {Se excluyeron de las variables dependientes, con la razón expuesta en el texto. Ver H-3.}
+  {Sección 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-3}{Hipótesis}
+  {Seleccionar los factores dependientes del dispositivo y analizarlos por separado, con corrección por comparaciones múltiples.}
+  {Se seleccionaron siete factores (facilidad de uso percibida, complejidad, utilidad percibida, beneficios percibidos, conveniencia, confianza y ventaja relativa), que se contrastan por separado como una familia con corrección de Holm (Holm, 1979).}
+  {Sección 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-4}{Hipótesis}
+  {Agregar una medida de anclaje validada en español (p.\,ej., SUS).}
+  {Se agregó la escala SUS en español como medida de anclaje, para comprobar que el instrumento derivado del H-TAM se comporta de forma coherente.}
+  {Secciones 1.5.2 y 1.5.3 (Tabla 1)}
+  {\Atendida}{--}{}
+
+\observacion{H-5}{Hipótesis}
+  {Adecuación a la población: aplicación oral, apoyos visuales y pocos reactivos.}
+  {Se agregó: ``El instrumento derivado del H-TAM tendrá pocos reactivos, alrededor de tres por factor, con una escala de cinco puntos acompañada de apoyos visuales, y se aplicará de forma oral, en consideración a la baja escolaridad o al deterioro cognitivo leve que pueden presentar algunos participantes''. En la Tabla 1 se indicó la aplicación oral.}
+  {Sección 1.5.2; Sección 1.5.3 (Tabla 1)}
+  {\Atendida}{--}{}
+
+\observacion{H-6}{Hipótesis}
+  {Nombre del diseño: no es ``diferencia de grupos'' sino medidas repetidas.}
+  {\textbf{Antes:} ``una hipótesis de diferencia de grupos''.\newline
+   \textbf{Después:} ``una hipótesis principal de diferencia entre condiciones de medidas repetidas, pues los mismos participantes usan ambos dispositivos''.}
+  {Sección 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-7}{Hipótesis}
+  {Orden: asignar al azar el dispositivo que se usa primero y analizar el efecto del orden.}
+  {El orden de uso se definió como variable de control asignada al azar. Se agregó: ``El orden de uso se asigna al azar mediante bloques balanceados, de modo que la mitad de los participantes comience con el Novint Falcon y la otra mitad con el Phantom Omni; su efecto se examina en el modelo lineal mixto''.}
+  {Secciones 1.5.1, 1.5.2 y 1.5.3 (Tabla 1)}
+  {\Atendida}{--}{}
+
+\observacion{H-8}{Hipótesis}
+  {Exposición: indicar número de sesiones por dispositivo, duración e intervalo.}
+  {--}
+  {--}
+  {\Pendiente}{Falta indicar el número de sesiones por dispositivo, su duración y el intervalo entre ellas. Fecha compromiso: [por definir].}{}
+
+\observacion{H-9}{Hipótesis}
+  {Muestra: calcularla formalmente (del orden de 34 para efecto mediano, $\alpha=0.05$, potencia 0.80) y describir el reclutamiento.}
+  {--}
+  {--}
+  {\Pendiente}{Faltan el cálculo del tamaño de muestra y la descripción del reclutamiento. Fecha compromiso: [por definir].}{}
+
+\observacion{H-10}{Hipótesis}
+  {Criterios de inclusión y exclusión: edad, capacidad funcional, visión, tamizaje cognitivo, contraindicaciones.}
+  {--}
+  {--}
+  {\Pendiente}{Faltan los criterios de inclusión y exclusión. Fecha compromiso: [por definir].}{}
+
+\observacion{H-11}{Hipótesis}
+  {Prueba estadística: t pareada o Wilcoxon; modelo mixto para orden, experiencia y dificultad.}
+  {Se agregó: ``Cada factor se contrasta por separado mediante la prueba $t$ pareada o, si las diferencias entre dispositivos no siguen una distribución normal, la prueba de rangos con signo de Wilcoxon, y las siete pruebas se tratan como una familia con corrección de Holm. Como análisis complementario, un modelo lineal mixto con el participante como efecto aleatorio incorporará el dispositivo, el orden de uso, la experiencia tecnológica previa y el nivel de dificultad aplicado''.}
+  {Sección 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-12}{Hipótesis}
+  {Dificultad como variable de confusión: definir quién asigna el nivel y mantenerlo equivalente.}
+  {Se agregó: ``cada nivel se define con parámetros relativos a cada dispositivo ---la amplitud del movimiento como porcentaje de su espacio de trabajo y la fuerza como porcentaje de su fuerza máxima continua---, y el nivel de cada sesión lo asigna un protocolo escrito de reglas fijas, idéntico para ambos dispositivos, a partir del desempeño de la sesión anterior. Así, la dificultad no depende del modelo de aprendizaje automático ni favorece a uno de los equipos''.}
+  {Sección 1.5.2}
+  {\Atendida}{--}{}
+
+\observacion{H-13}{Hipótesis}
+  {Diferencias entre equipos (agarre, espacio de trabajo, fuerza, grados de libertad): las diferencias se deberán a ese conjunto.}
+  {Se agregó: ``Las diferencias que se observen entre dispositivos se atribuirán al conjunto de características que los distinguen ---forma de agarre, espacio de trabajo, fuerza máxima y grados de libertad---, y no solo a su costo o a su fidelidad''.}
+  {Sección 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-14}{Hipótesis}
+  {Componente de aprendizaje automático sin hipótesis.}
+  {Se formuló la hipótesis secundaria sugerida: H$_{1,\mathrm{AA}}$: la concordancia del modelo con los evaluadores, medida con kappa ponderado, es mayor que la de la referencia de reglas fijas; H$_{0,\mathrm{AA}}$: es menor o igual.}
+  {Sección 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-15}{Hipótesis}
+  {Secuencia del modelo: aclarar si hay fase previa de recolección o evaluación fuera de línea.}
+  {Se agregó la secuencia: ``La evaluación se realizará fuera de línea, una vez concluidas las sesiones, en tres pasos: primero se reúnen los registros de desempeño que genera la plataforma; después, dos evaluadores\ldots\ registran el nivel que recomendarían para la siguiente\ldots; por último, el modelo se entrena con esos registros etiquetados y se valida con participantes distintos de los usados en el entrenamiento. Durante las sesiones el modelo no interviene en la asignación de la dificultad''.}
+  {Secciones 1.1.3 (último párrafo) y 1.4.2 (objetivo 5)}
+  {\Atendida}{--}{}
+
+\observacion{H-16}{Hipótesis}
+  {Volumen de datos: con decenas de participantes, presentar el modelo como exploratorio.}
+  {El componente se presenta como exploratorio en los objetivos, la hipótesis y la justificación tecnológica.}
+  {Secciones 1.3, 1.4.2 y 1.5.1}
+  {\Atendida}{--}{}
+
+\observacion{H-17}{Hipótesis}
+  {Etiquetas: usar dos evaluadores con formación en rehabilitación o actividad física y medir su acuerdo.}
+  {Se agregó: ``dos evaluadores con formación en rehabilitación o en actividad física revisan de forma independiente cada sesión y registran el nivel que recomendarían para la siguiente, y su acuerdo se mide con kappa ponderado antes de resolver los desacuerdos por consenso''.}
+  {Secciones 1.1.3 (último párrafo) y 1.4.2 (objetivo 5)}
+  {\Atendida}{--}{}
+
+\observacion{H-18}{Hipótesis}
+  {Métrica: kappa ponderado en lugar de exactitud simple.}
+  {Se adoptó el kappa ponderado como métrica de concordancia del modelo y de las reglas fijas frente a los evaluadores.}
+  {Secciones 1.5.1 y 1.5.3 (Tabla 1)}
+  {\Atendida}{--}{}
+
+\observacion{H-19}{Hipótesis}
+  {Completar la tabla de variables (usabilidad, emociones, desempeño, molestias, concordancia, orden, experiencia, dificultad).}
+  {Se rehízo la Tabla 1 con las columnas variable, tipo, indicador operacional, unidad y escala, e instrumento, y con las diez variables sugeridas en el reporte (la fila ``Actividad y acompañamiento'' se sustituyó por el control del orden y el protocolo de dificultad).}
+  {Sección 1.5.3, Tabla 1}
+  {\Atendida}{--}{}
+
+% ===================== REFERENCIAS =====================
+\observacion{R-1}{Referencias}
+  {Encabezado ``Bibliografía''.}
+  {Se cambió el encabezado a ``Referencias'' (\texttt{\textbackslash printbibliography[title=Referencias]}).}
+  {Referencias}
+  {\Atendida}{--}{}
+
+\observacion{R-2}{Referencias}
+  {Conector ``\&'' en la lista y en las citas; en español, ``y''.}
+  {Se redefinió el delimitador final de nombres del estilo APA para usar ``y'' en citas narrativas, parentéticas y en la lista. Ej.: ``(Danousis y Goumopoulos, 2023)''.}
+  {Preámbulo; todas las citas y la lista de referencias}
+  {\Atendida}{--}{}
+
+\observacion{R-3}{Referencias}
+  {Fecha de consulta: ``Consultado el\ldots, desde'' en lugar de ``Recuperado el\ldots de''.}
+  {Se redefinieron las cadenas del estilo; ahora se imprime ``Recuperado el 3 de noviembre de 2026, de https://\ldots''.}
+  {Referencias: INEGI (2026a, 2026b), OMS (2025)}
+  {\Atendida}{--}{}
+
+\observacion{R-4}{Referencias}
+  {El enlace de la ENDUTIH aparece con espacios entre caracteres.}
+  {Se cargó el paquete \texttt{xurl}, que permite cortar la URL sin insertar espacios.}
+  {Referencias: INEGI (2026b)}
+  {\Atendida}{--}{}
+
+\observacion{R-5}{Referencias}
+  {Intervalos de páginas con guion corto (1139-1145).}
+  {Se definió la semirraya como separador de rangos: ``1139--1145'', ``104--119'', ``814--834''.}
+  {Referencias}
+  {\Atendida}{--}{}
+
+\observacion{R-6}{Referencias}
+  {Huber et al.\ (2021): congreso citado como revista.}
+  {Se cambió el tipo de entrada; ahora se imprime ``En \textit{2021 IEEE Symposium Series on Computational Intelligence (SSCI)} (pp.~1--8). IEEE. https://doi.org/\ldots''.}
+  {Referencias: Huber et al.\ (2021)}
+  {\Atendida}{--}{}
+
+\observacion{R-7}{Referencias}
+  {Muñoz-Ortiz et al.\ (2025): se da el enlace del repositorio; usar el DOI.}
+  {Se sustituyó el enlace de SciELO por el DOI 10.36789/sanusrevenf.vi21.545 y se corrigió el título según la publicación (``Deterioro cognitivo y reserva cognitiva\ldots'').}
+  {Referencias: Muñoz-Ortiz et al.\ (2025)}
+  {\Atendida}{En la versión 3 se comprobó que el DOI registrado lleva punto doble (10.36789/sanusrevenf..vi21.545), que es el que resuelve en doi.org; se corrigió y se agregó el número 21 (ver S-4).}{}
+
+\observacion{R-8}{Referencias}
+  {Dos citas textuales de pertinencia limitada; parafrasear.}
+  {Ver A-6.}{--}{\Atendida}{Misma observación que A-6.}{}
+
+\observacion{R-9}{Referencias}
+  {Dieciséis referencias; ampliar con aceptación tecnológica, háptica en adultos mayores y validación de instrumentos.}
+  {Se agregaron 11 referencias: aceptación tecnológica (Davis, 1989; Venkatesh et al., 2003; Chen y Chan, 2014; Qiu y Luximon, 2025; además se citó Murciano-Hueso et al., 2022, que estaba en la lista sin citarse); háptica en adultos mayores y comparación de dispositivos (Ramírez-Fernández et al., 2015; Marchal-Crespo y Reinkensmeyer, 2008; Vanacken et al., 2010); exergames (Hai et al., 2022; Chen et al., 2023); análisis (Holm, 1979); y datos locales (INEGI, 2021).}
+  {Referencias}
+  {\Parcial}{Faltan las referencias de validación de instrumentos (validez de contenido, confiabilidad, escala SUS en español). Fecha compromiso: [por definir]. Los DOI de todas las referencias se verificaron en la versión 3 (ver S-4).}{}
+
+% ===================== FORMA =====================
+\observacion{F-1}{Forma}
+  {Dedicatoria, agradecimientos, resumen y abstract con texto de plantilla; índice de figuras vacío.}
+  {Se eliminaron la dedicatoria, los agradecimientos, el resumen, el abstract y el índice de figuras. Se conservan el índice general y el índice de tablas.}
+  {Páginas preliminares}
+  {\Atendida}{--}{}
+
+\observacion{F-2}{Forma}
+  {La portada dice ``TESIS para obtener el título''.}
+  {\textbf{Antes:} ``T E S I S''\newline \textbf{Después:} ``ANTEPROYECTO DE TESIS''.}
+  {Portada}
+  {\Atendida}{--}{}
+
+\observacion{F-3}{Forma}
+  {El capítulo se titula ``Introducción'' pero no contiene una.}
+  {\textbf{Antes:} ``Capítulo 1. Introducción''\newline \textbf{Después:} ``Capítulo 1. Protocolo de investigación''.}
+  {Capítulo 1, p.~1; índice general}
+  {\Atendida}{--}{}
+
+\observacion{F-4}{Forma}
+  {La sección de hipótesis no tiene subapartados y mezcla hipótesis, variables y tabla.}
+  {La sección se renombró ``Hipótesis y variables'' y se dividió en tres subapartados: 1.5.1 Hipótesis, 1.5.2 Variables y 1.5.3 Operacionalización.}
+  {Sección 1.5}
+  {\Atendida}{--}{}
+
+\observacion{F-5}{Forma}
+  {Terminología: alternan adopción, aceptación y valoración; fijar ``aceptación inicial'' y definirla.}
+  {Ver PL-7.}{--}{\Atendida}{Misma observación que PL-7.}{}
+
+\observacion{F-6}{Forma}
+  {Anglicismo exergaming: definirlo en la primera mención y evaluar un equivalente en español.}
+  {Ver A-8.}{--}{\Atendida}{Misma observación que A-8.}{}
+% ===================== SEGUNDA REVISIÓN (VERSIÓN 3) =====================
+\observacion{S-1}{Planteamiento (2.ª revisión)}
+  {Disponibilidad del Phantom Omni: mencionar en el planteamiento que su sucesor directo, el 3D Systems Touch (antes Geomagic Touch), conserva la arquitectura de brazo serial con empuñadura tipo lápiz, se conecta por USB y sigue comercializándose.}
+  {Se agregó: ``No obstante, el Omni tiene un sucesor directo: el 3D Systems Touch (antes Geomagic Touch), conserva la arquitectura de brazo serial con empuñadura tipo lápiz, se conecta por USB y sigue comercializándose (3D Systems, 2026)''. Al final del mismo párrafo se agregó ``\ldots equipos equivalentes disponibles, como el Touch en el caso del brazo serial''. Se agregó la referencia de la página del fabricante.}
+  {Sección 1.2, tercer párrafo, p.~8; Referencias, p.~18}
+  {\Atendida}{--}{}
+
+\observacion{S-2}{Justificación (2.ª revisión)}
+  {Indicar si el préstamo es de un Omni FireWire o de un Touch USB, porque cambia el riesgo de compatibilidad descrito en la viabilidad.}
+  {Se precisó en el planteamiento (``un Phantom Omni original, con conexión FireWire, obtenido en préstamo'') y en la viabilidad: ``El equipo prestado es un Phantom Omni original con conexión FireWire y no un Touch con conexión USB, de modo que el riesgo de compatibilidad descrito se mantiene: la verificación incluirá la tarjeta FireWire y la versión del kit de desarrollo OpenHaptics que reconozca el Omni\ldots\ Si el Omni no pudiera operarse, el equivalente disponible sería un Touch con conexión USB, cuya obtención tendría que gestionarse con los asesores''.}
+  {Sección 1.2, p.~8; Sección 1.3, párrafo ``Viabilidad'', p.~12}
+  {\Atendida}{--}{}
+
+\observacion{S-3}{Referencias (2.ª revisión)}
+  {Completar Hai et al.\ (2022) con volumen, número y páginas del número publicado.}
+  {Se completó con los datos del registro del DOI: \textit{Games for Health Journal}, \textit{11}(4), 207--224.}
+  {Referencias, p.~18}
+  {\Atendida}{--}{}
+
+\observacion{S-4}{Referencias (2.ª revisión)}
+  {Revisar que todos los DOI nuevos resuelvan.}
+  {Se consultaron en doi.org los 29 DOI de la lista; 28 resolvían. El de Muñoz-Ortiz et al.\ (2025) no resolvía: se sustituyó por el registrado en Crossref, 10.36789/sanusrevenf..vi21.545 (con punto doble), y se agregó el número 21. Además, el DOI de Ramírez-Fernández et al.\ (2015) está registrado como artículo de revista, por lo que la referencia se cambió a \textit{EAI Endorsed Transactions on Pervasive Health and Technology}, \textit{1}(2), Artículo e3.}
+  {Referencias}
+  {\Atendida}{--}{}
+
+\observacion{S-5}{Justificación (2.ª revisión)}
+  {Logística: hay un solo ejemplar de cada dispositivo y las sesiones serán secuenciales. Estimar cuántas sesiones caben en el periodo y si alcanza para la muestra de la sección 5.2.}
+  {Se agregó el párrafo ``Logística de las sesiones''. Con tres sesiones de 25 minutos por dispositivo (seis por participante) y 34 participantes (40 con margen de abandono), se requieren de 204 a 240 sesiones, de 102 a 120 por dispositivo. Con bloques de una hora, cuatro bloques diarios y cuatro días por semana con un solo dispositivo en uso, caben 16 sesiones semanales y el trabajo de campo requiere de 13 a 16 semanas; con ambos dispositivos en paralelo y dos supervisores, unas ocho semanas. Se concluyó que la muestra es alcanzable si el periodo de sesiones dura al menos cuatro meses con un solo equipo en uso, o dos meses con ambos en paralelo.}
+  {Sección 1.3, párrafo ``Logística de las sesiones'', p.~12}
+  {\Parcial}{El periodo de trabajo de campo aún no está definido; se fijará en el cronograma con los asesores y se contrastará con la duración mínima estimada. Las sesiones por dispositivo y el tamaño de muestra se tomaron del diseño en preparación (ver H-8 y H-9). Fecha compromiso: [por definir].}{}
+
+\observacion{S-6}{Forma (2.ª revisión)}
+  {La portada dice ``Diciembre de 2026''; usar la fecha de entrega.}
+  {\textbf{Antes:} ``Diciembre de 2026''\newline \textbf{Después:} ``Noviembre de 2026''.}
+  {Portada}
+  {\Atendida}{--}{}
+\end{matriz}
+
+\ResumenAtencion
+\Firmas
+
+\end{document}

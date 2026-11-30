@@ -1,0 +1,128 @@
+\chapter{Introducción}
+
+\section{Antecedentes}
+\label{sec:antecedentes}
+
+Los antecedentes del proyecto se organizan en cuatro líneas relacionadas: el uso de videojuegos para promover la actividad física en adultos mayores, la integración de retroalimentación háptica en entornos de ejercicios, el aprendizaje automático aplicado a datos de interacción y los factores que intervienen en la adopción tecnológica durante la vejez. Esta organización permite distinguir los resultados sobre desempeño físico y funcionamiento de los modelos de los hallazgos sobre experiencia de uso, motivación y emociones. La selección retoma las investigaciones identificadas en la revisión de fuentes del proyecto y se amplía con un estudio sobre aprendizaje automático; las publicaciones consideradas corresponden al periodo de 2018 a 2026.
+
+\subsection{Videojuegos y actividad física en adultos mayores}
+
+\textcite{DuqueFernandez2022} analizaron mediante una revisión sistemática 54 artículos localizados en Scopus, SciELO y Google Académico. Su objetivo fue examinar el uso de videojuegos serios como recurso para la actividad física en adultos mayores. Los trabajos revisados describen aportaciones al mantenimiento de capacidades físicas y funcionales, así como a aspectos biopsicosociales. Esta revisión respalda el uso de videojuegos para organizar los ejercicios del proyecto. Sin embargo, no establece una comparación entre los dispositivos hápticos; por ello, será necesario evaluar cuál resulta mejor valorado por los participantes.
+
+\subsection{Retroalimentación háptica y entornos de ejercicios}
+
+\textcite{PachecoBarrios2024} examinaron aplicaciones de la tecnología háptica mediante una revisión de 34 ensayos aleatorizados. La síntesis identificó resultados favorables en tareas sensoriomotoras y en el entrenamiento de habilidades clínicas, aunque se trata de aplicaciones y poblaciones diversas. Los hallazgos sobre autoeficacia en contextos de formación no equivalen a demostrar un incremento de la confianza tecnológica en adultos mayores. Su aportación al proyecto consiste en fundamentar el uso de retroalimentación háptica y la necesidad de evaluar tanto el desempeño como la experiencia de uso. Una mejora en los movimientos no implica necesariamente mayor motivación, confianza o adopción del dispositivo.
+
+\textcite{CortesGarcia2025} propusieron un entorno virtual para ejercicios de la extremidad superior distal mediante el Novint Falcon, con control de impedancia adaptativo y compensación neuronal. Su metodología integra el modelado del dispositivo, el diseño del entorno y pruebas experimentales preliminares del sistema. Los resultados aportan evidencia inicial de su funcionamiento técnico; la validación clínica permanece pendiente. Para este proyecto, el estudio muestra una forma de integrar ejercicios virtuales y fuerzas ajustables. Sin embargo, no compara su adopción con la del Phantom Omni ni evalúa las emociones de los adultos mayores durante el uso. Estos aspectos deberán estudiarse con los participantes del proyecto.
+
+\subsection{Aprendizaje automático y personalización de ejercicios}
+
+Los datos de un videojuego de ejercicios también se han empleado para estimar estados motores y cognitivos de adultos mayores. En un estudio con 15 participantes se compararon modelos de aprendizaje automático con etiquetas derivadas de pruebas clínicas; Random Forest obtuvo el mejor desempeño entre los modelos evaluados, con una exactitud de clasificación del 95.6\% en la evaluación motora y del 93.6\% en el tamizaje cognitivo, aunque el tamaño reducido de la muestra limita la generalización \parencite{DanousisGoumopoulos2023}. Este trabajo orienta la captura y el análisis de datos de desempeño para el proyecto. Sin embargo, su modelo evalúa capacidades; no recomienda dificultad ni demuestra mejoras en la adopción de dispositivos hápticos.
+
+\textcite{Huber2021} desarrollaron un videojuego de realidad virtual que emplea aprendizaje por refuerzo profundo para generar laberintos con ejercicios y adaptar su dificultad. Evaluaron el prototipo con 19 estudiantes, de edad media de 26.84 años, mediante cuestionarios y registros de frecuencia cardiaca. El primer laberinto resultó demasiado fácil para 9 participantes y demasiado difícil para 4; en este grupo, la valoración de dificultad en escala invertida pasó de una media de 1.69 ($DE=0.46$) a 2.46 ($DE=1.15$) en el segundo laberinto, y entre quienes lo consideraron fácil la frecuencia cardiaca media aumentó de 89.96 a 93.90 latidos por minuto. En cambio, entre quienes estaban satisfechos con el primer nivel los resultados fueron contradictorios: la complejidad percibida disminuyó de 3.0 a 1.67, mientras que la frecuencia cardiaca media aumentó ligeramente, de 92.66 a 94.40 latidos por minuto. Los autores no reportaron pruebas de significancia ni tamaños del efecto. El estudio constituye una prueba de concepto, sin validación suficiente para generalizar sus resultados. Su aporte al proyecto es mostrar cómo la IA puede modificar el reto a partir de la respuesta del usuario; su aplicación a adultos mayores y dispositivos hápticos requiere una evaluación propia.
+
+\textcite{Kaplan2018} compararon cuatro formas de ajustar la dificultad de un videojuego de ejercicios: constante, progresiva, basada en desempeño y basada en señales fisiológicas. Reclutaron 15 jóvenes y 14 adultos mayores, quienes probaron las cuatro condiciones y respondieron la \textit{Flow State Scale}, que mide la experiencia de flujo, relacionada con la concentración y el disfrute.
+% PENDIENTE: insertar aquí las puntuaciones medias de flujo de jóvenes y adultos mayores por condición, tomadas del artículo (doi:10.3390/computers7040059).
+Los resultados mostraron diferencias por edad: los adultos mayores tuvieron menor probabilidad de experimentar flujo que los jóvenes bajo los mismos métodos de ajuste; en ellos, los ajustes progresivos y fisiológicos favorecieron esa experiencia, mientras que el ajuste basado en desempeño resultó favorable principalmente para los jóvenes. Este estudio no evalúa un modelo de aprendizaje automático, pero aporta evidencia sobre la personalización de ejercicios. Su muestra pequeña limita la generalización y advierte que adaptar la dificultad según los aciertos no garantiza una mejor experiencia en adultos mayores. Para el proyecto, orienta la revisión de las recomendaciones junto con la comodidad y la opinión del participante.
+
+La recomendación de dificultad constituye una propuesta de este proyecto a partir de esa posibilidad de analizar datos de interacción. Se explorará si un modelo sencillo puede reproducir las recomendaciones de un evaluador para seleccionar configuraciones de los ejercicios. Para ello será necesario reunir registros etiquetados, separar los participantes utilizados en entrenamiento y validación, y contrastar el modelo con una referencia de reglas fijas. Esta comparación permitirá valorar si el aprendizaje automático aporta utilidad frente a una solución más sencilla. La pertinencia de las recomendaciones y su relación con la experiencia de uso deberán examinarse en la población seleccionada, sin asumir que personalizar la dificultad aumenta por sí mismo la motivación o reduce la ansiedad.
+
+\subsection{Adopción tecnológica y experiencia emocional}
+
+La experiencia emocional de las personas mayores ante la tecnología se ha examinado mediante 51 entrevistas semiestructuradas a mayores de 60 años, en las que se abordaron su perfil digital, las emociones asociadas al uso de tecnología y su valoración crítica. Los testimonios muestran miedo, frustración y ansiedad, junto con orgullo y disfrute al aprovechar los recursos digitales \parencite{MurcianoHueso2026}. Los participantes también señalan barreras relacionadas con el diseño de los dispositivos y la formación. Por su carácter cualitativo y su contexto, los hallazgos no permiten establecer causas ni generalizar a la Sierra Sur de Oaxaca. Para el proyecto, respaldan la observación de las emociones, la familiarización guiada y el uso de instrucciones comprensibles.
+
+\textcite{Schmidt2025} analizaron las opiniones de adultos mayores con deterioro cognitivo leve sobre tecnologías propuestas para su uso. Realizaron una revisión de alcance siguiendo PRISMA-ScR e incluyeron 83 estudios localizados en nueve bases de datos. Encontraron que las tecnologías podían percibirse como útiles, aunque persistían dificultades de uso; también identificaron la importancia de la comodidad, la confianza y la autonomía. Por centrarse en personas con deterioro cognitivo leve y tecnologías diversas, sus resultados no representan a todos los adultos mayores ni comparan dispositivos hápticos. Para el proyecto, orientan instrucciones sencillas y una evaluación de la confianza y comodidad durante los ejercicios, además del desempeño registrado por el sistema. En conjunto, ambos trabajos indican que las reacciones emocionales negativas coexisten con una valoración positiva de la utilidad de la tecnología, y que la comodidad, la confianza y la autonomía influyen en su aceptación \parencite{MurcianoHueso2026,Schmidt2025}.
+
+En el contexto oaxaqueño, se estudió la relación entre la reserva cognitiva (RC) y el deterioro cognitivo (DC) en 51 adultos mayores de San Jerónimo Yahuiche, mediante la Evaluación Cognitiva de Montreal y una escala de reserva cognitiva con un diseño transversal y correlacional; no se encontró una relación directa entre ambas variables \parencite{MunozOrtiz2025}. Respecto a la prevalencia, “En cuanto al DC, se observó que el 45.1~\% de los adultos mayores presentaba un deterioro leve, mientras que el 54.9~\% se encontraba dentro de los rangos normales de función cognitiva” \parencite[p.~7]{MunozOrtiz2025}. Los autores plantean, de forma especulativa, una posible explicación vinculada a las actividades cotidianas de la comunidad:
+
+\begin{quote}
+Nuestro resultado podría estar relacionado con las actividades rutinarias llevadas a cabo por las mujeres de San Jerónimo Yahuiche, como la elaboración de artesanías con barro negro, tejido de palma, uso de telar, jardinería y preparación de alimentos. Se especula que estas actividades podrían contribuir al desarrollo de la RC; sin embargo, aún no existen evidencias científicas que respalden esta afirmación. \parencite[p.~11]{MunozOrtiz2025}
+\end{quote}
+
+\noindent Este antecedente aporta contexto sobre adultos mayores de una comunidad oaxaqueña, pero no estudia adopción tecnológica ni permite trasladar sus porcentajes a la Sierra Sur. Su relación con el proyecto consiste en considerar las diferencias cognitivas al explicar los ejercicios y valorar su comprensión, sin interpretar los errores de interacción como un diagnóstico.
+
+\subsection{Síntesis crítica y brecha de investigación}
+
+En conjunto, los estudios revisados ofrecen fundamentos complementarios: los videojuegos aportan formas de organizar ejercicios para adultos mayores; la háptica permite incorporar fuerzas a la interacción; el aprendizaje automático ofrece herramientas para analizar registros de desempeño; y la literatura sobre adopción tecnológica muestra la relevancia de las emociones y la experiencia previa. Sin embargo, estas líneas no proporcionan por sí mismas una respuesta sobre la adopción de los dos dispositivos seleccionados en exergaming. Los resultados físicos, técnicos o de clasificación no sustituyen la evaluación de factores como la facilidad de uso, la utilidad percibida y la confianza, y los estudios sobre tecnologías digitales generales requieren contrastarse en una interacción háptica concreta.
+
+En las fuentes examinadas no se identificó una evaluación conjunta de estos factores que compare el Novint Falcon y el Phantom Omni mediante exergaming (videojuegos que requieren actividad física como principal forma de interacción) y dirigida a adultos mayores de Miahuatlán de Porfirio Díaz, municipio de la Sierra Sur de Oaxaca. Esta observación delimita una brecha dentro de la literatura revisada; no constituye una afirmación de inexistencia de investigaciones en otros repositorios o contextos. El aporte propuesto consiste en integrar y evaluar un módulo de recomendación de dificultad y generar evidencia situada sobre la adopción de ambas formas de interacción, considerando la experiencia tecnológica previa, los niveles aplicados y condiciones comparables de actividad y acompañamiento. Así, la investigación podrá examinar las diferencias observadas entre dispositivos sin anticipar superioridad de alguno ni atribuir a la inteligencia artificial beneficios que el diseño no permita comprobar.
+
+
+\section{Planteamiento del problema}
+\label{sec:planteamiento}
+
+El envejecimiento de la población es una de las transformaciones demográficas más relevantes a nivel mundial. De acuerdo con la \textcite{WHO2025}, para 2030 una de cada seis personas en el mundo tendrá 60 años o más. En México, la Encuesta Intercensal 2025 registró 19.2 millones de personas de este grupo de edad, el 14.7\,\% de la población \parencite{INEGI2026a}. Con la edad disminuyen la fuerza, la destreza y el control del movimiento de la extremidad superior \parencite{DayanidhiValeroCuevas2014}, y aunque los videojuegos serios han mostrado aportaciones al mantenimiento de capacidades físicas y funcionales en adultos mayores \parencite{DuqueFernandez2022}, esta población es la que menos utiliza tecnologías digitales: en 2025, solo el 57.8\,\% de las personas de 65 a 74 años y el 30.3\,\% de las de 75 años o más usaban internet, frente al 86.1\,\% del total nacional \parencite{INEGI2026b}.
+
+En Oaxaca estas condiciones se acentúan. La entidad registró en 2025 el segundo porcentaje más bajo de usuarios de internet del país (78.6\,\%) y solo el 64.0\,\% de sus hogares contaba con conexión \parencite{INEGI2026b}; además, en una comunidad rural del estado se reportó deterioro cognitivo leve en el 45.1\,\% de los adultos mayores evaluados \parencite{MunozOrtiz2025}. En la Sierra Sur, el acceso a equipo especializado es limitado, por lo que resulta pertinente valorar si un dispositivo háptico de menor costo, como el Novint Falcon, recibe una valoración similar a la de uno de mayor fidelidad, como el Phantom Omni.
+
+La retroalimentación háptica ha mostrado resultados favorables en tareas sensoriomotoras \parencite{PachecoBarrios2024}, pero el funcionamiento técnico de un dispositivo no garantiza su adopción. Los adultos mayores manifiestan miedo, frustración y ansiedad al usar tecnología \parencite{MurcianoHueso2026}, y la comodidad y la confianza influyen en cómo la valoran \parencite{Schmidt2025}. A ello se suma la dificultad de los ejercicios: en adultos mayores, el ajuste basado solo en el desempeño no favoreció la experiencia de juego, a diferencia de lo observado en jóvenes \parencite{Kaplan2018}. Investigaciones recientes han empleado aprendizaje automático para estimar capacidades a partir de datos de juego \parencite{DanousisGoumopoulos2023} o para adaptar el reto con participantes jóvenes \parencite{Huber2021}; sin embargo, no se identificaron estudios que comparen los factores de adopción del Novint Falcon y el Phantom Omni en exergaming, ni que lo hagan con adultos mayores de Miahuatlán de Porfirio Díaz u otros municipios de la Sierra Sur de Oaxaca.
+
+Para examinar estas diferencias se toma como referencia el modelo H-TAM (\textit{Healthcare Technology Acceptance Model}), que \textcite{HarrisRogers2023} desarrollaron a partir de entrevistas semiestructuradas con 23 adultos mayores estadounidenses con hipertensión, de 65 a 84 años. El modelo reúne siete consideraciones iniciales (familiaridad, beneficios percibidos, facilidad de uso percibida, necesidad percibida para sí mismo, necesidad percibida para otros, ventaja relativa y complejidad) y ocho factores adicionales (disposición a seguir consejos de personas cercanas, compatibilidad, conveniencia, condiciones facilitadoras, utilidad percibida, privacidad, norma subjetiva y confianza). Se trata de un modelo conceptual derivado de un estudio cualitativo sobre tecnologías de salud distintas de los dispositivos hápticos y no cuenta con una escala validada; por ello, sus factores se emplearán como criterios de evaluación y deberán adaptarse al exergaming.
+
+Por lo anterior, se plantea la siguiente pregunta de investigación: \textit{¿qué diferencias existen en los factores del modelo H-TAM en adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca, al practicar exergaming con el Novint Falcon y el Phantom Omni durante 2026-2027?}
+
+
+\section{Justificación}
+\label{sec:justificacion}
+
+La presente investigación se justifica en cuatro dimensiones: científica, tecnológica, social y metodológica.
+
+\textbf{Científica.} La literatura revisada aborda por separado el uso de videojuegos para la actividad física de adultos mayores \parencite{DuqueFernandez2022}, los efectos de la retroalimentación háptica en tareas sensoriomotoras \parencite{PachecoBarrios2024}, el análisis de datos de juego mediante aprendizaje automático \parencite{DanousisGoumopoulos2023} y las emociones que acompañan el uso de tecnología en la vejez \parencite{MurcianoHueso2026}. Sin embargo, en las fuentes examinadas no se identificó un estudio que compare los factores de adopción del Novint Falcon y del Phantom Omni en exergaming, ni que lo haga con adultos mayores de Miahuatlán de Porfirio Díaz. Este estudio aportará evidencia situada sobre si dos dispositivos de distinto costo y fidelidad producen diferencias en los factores del H-TAM, dimensiones que no se infieren del desempeño técnico de los dispositivos. Asimismo, permitirá contrastar en esta población la advertencia de que el ajuste de dificultad basado solo en el desempeño no favorece necesariamente la experiencia de los adultos mayores \parencite{Kaplan2018}.
+
+\textbf{Tecnológica.} El proyecto generará una plataforma de exergaming para la extremidad superior que funcione con ambos dispositivos y un módulo de recomendación de dificultad cuyo desempeño se contrastará con las decisiones de un evaluador y con una referencia de reglas fijas. Esta comparación indicará si el aprendizaje automático ofrece una utilidad real frente a una solución más sencilla, información necesaria antes de incorporarlo en aplicaciones de ejercicio para adultos mayores. Además, si el Novint Falcon, de menor costo, obtiene una valoración comparable a la del Phantom Omni, los resultados respaldarán su uso en espacios con recursos limitados, como los de la Sierra Sur, donde el acceso a equipo especializado es reducido.
+
+\textbf{Social.} En México, las personas de 60 años o más suman 19.2 millones \parencite{INEGI2026a}, y son el grupo que menos utiliza tecnologías digitales: solo el 30.3\,\% de quienes tienen 75 años o más usa internet, frente al 86.1\,\% del total nacional \parencite{INEGI2026b}. Oaxaca presenta el segundo porcentaje más bajo de usuarios de internet del país \parencite{INEGI2026b}. Los beneficiarios directos serán los adultos mayores de Miahuatlán de Porfirio Díaz que participen en el estudio, quienes tendrán una experiencia guiada con dispositivos hápticos y ejercicios ajustados a sus capacidades. Los beneficiarios indirectos serán sus familias y cuidadores, así como los profesionales de la salud y de la actividad física de la región, que contarán con información sobre qué dispositivo y qué forma de interacción resultan mejor valorados por esta población. El estudio no pretende demostrar mejoras clínicas ni de capacidad física; su aporte social consiste en identificar condiciones que faciliten que los adultos mayores adopten y utilicen estas tecnologías.
+
+\textbf{Metodológica.} El estudio integrará en un mismo procedimiento la medición de los factores del H-TAM con los registros de desempeño que genera la plataforma, en condiciones comparables de actividad y acompañamiento para ambos dispositivos. Del mismo modo, el procedimiento para entrenar y validar el modelo de recomendación ---con participantes distintos en el entrenamiento y la validación, y una referencia de reglas fijas--- podrá replicarse en otros municipios de la Sierra Sur o con otros dispositivos hápticos.
+
+
+\section{Objetivos}
+\label{sec:objetivos}
+
+\subsection{Objetivo general}
+
+Comparar los factores del modelo H-TAM en adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca, al practicar exergaming con el Novint Falcon y el Phantom Omni, durante el periodo 2026-2027.
+
+\subsection{Objetivos específicos}
+
+\begin{enumerate}
+    \item Diseñar un conjunto de ejercicios para la extremidad superior con niveles de dificultad equivalentes en el Novint Falcon y el Phantom Omni, adecuados a las capacidades de adultos mayores.
+    \item Evaluar la concordancia de un modelo de aprendizaje automático con las recomendaciones de dificultad de un evaluador, contrastando su desempeño con el de una referencia de reglas fijas mediante validación con participantes independientes.
+    \item Medir los factores del H-TAM en los participantes después de practicar exergaming con cada dispositivo, mediante un instrumento derivado del modelo y adaptado a adultos mayores.
+    \item Analizar las diferencias entre ambos dispositivos en los factores del H-TAM, considerando la experiencia tecnológica previa de los participantes y los niveles de dificultad aplicados.
+    \item Proponer recomendaciones para la selección del dispositivo háptico y la configuración de los ejercicios dirigidos a adultos mayores de la Sierra Sur de Oaxaca, con base en los resultados obtenidos.
+\end{enumerate}
+
+
+\section{Hipótesis}
+\label{sec:hipotesis}
+
+La investigación plantea una hipótesis de diferencia de grupos que responde tentativamente a la pregunta formulada. La unidad de análisis son los adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca, que practiquen exergaming con ambos dispositivos durante 2026-2027. Se formula sin indicar dirección porque las fuentes revisadas no permiten anticipar la superioridad de alguno de los dispositivos.
+
+\textbf{Hipótesis de investigación o alterna (H$_1$).} La puntuación global de los factores del modelo H-TAM de los adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca, difiere según el dispositivo háptico, Novint Falcon o Phantom Omni, con el que practican exergaming.
+
+\textbf{Hipótesis nula (H$_0$).} No existe diferencia en la puntuación global de los factores del modelo H-TAM de los adultos mayores de Miahuatlán de Porfirio Díaz, Oaxaca, entre practicar exergaming con el Novint Falcon y hacerlo con el Phantom Omni.
+
+La variable independiente es el dispositivo háptico y la variable dependiente es la puntuación global de los factores del H-TAM. La Tabla~\ref{tab:variables} presenta la definición operacional de estas variables y de las que se considerarán como intervinientes o de control.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Operacionalización de las variables de la hipótesis}
+\label{tab:variables}
+\begin{tabularx}{\textwidth}{@{}p{0.2\textwidth}p{0.14\textwidth}XX@{}}
+\toprule
+\textbf{Variable} & \textbf{Tipo} & \textbf{Indicador} & \textbf{Medición} \\
+\midrule
+Dispositivo háptico & Independiente & Dispositivo empleado en la sesión de exergaming & Categórica: Novint Falcon o Phantom Omni \\
+\addlinespace
+Factores del H-TAM & Dependiente & Puntuación global de los 15 factores del modelo & Promedio de los ítems del instrumento derivado del H-TAM, en escala Likert de 1 a 5, donde un valor mayor indica una valoración más favorable \\
+\addlinespace
+Experiencia tecnológica previa & Interviniente & Frecuencia previa de uso de tecnologías digitales & Respuesta del participante en un cuestionario inicial \\
+\addlinespace
+Nivel de dificultad aplicado & Interviniente & Nivel asignado en cada sesión & Registro generado por la plataforma \\
+\addlinespace
+Actividad y acompañamiento & Control & Ejercicios equivalentes y mismo acompañamiento con ambos dispositivos & Verificación en la bitácora de pruebas \\
+\bottomrule
+\end{tabularx}
+\end{table}

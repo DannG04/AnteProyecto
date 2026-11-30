@@ -1,0 +1,2743 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{3DSystemsTouch}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b155e62a7e1b9b7ac446dbd3366a84cc}{%
+           family={{3D Systems}},
+           familyi={3\bibinitperiod}}}%
+      }
+      \strng{namehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{fullhash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{fullhashraw}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{bibnamehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authorbibnamehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authornamehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authorfullhash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authorfullhashraw}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{Touch Haptic Device}
+      \field{urlday}{26}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.3dsystems.com/haptics-devices/touch
+      \endverb
+      \verb{url}
+      \verb https://www.3dsystems.com/haptics-devices/touch
+      \endverb
+    \endentry
+    \entry{ChenChan2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=89000e53e1b796d08aec88db79b94714}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Ke},
+           giveni={K\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=38bd3fc22c8cb39179885513c0b9074f}{%
+           family={Chan},
+           familyi={C\bibinitperiod},
+           given={Alan\bibnamedelimb Hoi\bibnamedelima Shou},
+           giveni={A\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{fullhash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{fullhashraw}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{bibnamehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authorbibnamehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authornamehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authorfullhash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authorfullhashraw}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ergonomics}
+      \field{langid}{english}
+      \field{number}{5}
+      \field{title}{Gerontechnology Acceptance by Elderly {Hong Kong Chinese}: A Senior Technology Acceptance Model ({STAM})}
+      \field{volume}{57}
+      \field{year}{2014}
+      \field{pages}{635\bibrangedash 652}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1080/00140139.2014.895855
+      \endverb
+    \endentry
+    \entry{ChenX2023}{article}{}{}
+      \name{author}{10}{}{%
+        {{un=1,uniquepart=given,hash=c6649d02b24225ca4c9012cee6c790de}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=2d3ca9e768acaf462df8bda795ff0181}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Lina},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8ee30c3df8567c05e12589d44c35168}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={Hui},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc3d0afac30a463f9076b38631b4eff3}{%
+           family={Ning},
+           familyi={N\bibinitperiod},
+           given={Hongting},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99051f1ade6e937757b3e9e4db60c4c2}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Shuang},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=821e232fe91c38fbbe2ba294747e2eef}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Mingyue},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81c01dad4e12f080ce179450668ef97b}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Dian},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f58b439784c8b279ab278ab57caf4222}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Yifei},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c000f2d686c6fa4b94d8431f81320b45}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f1e33032cdd17c1c4c17fe05bd0772d}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fcec9bb019a48f994cf390066d6aa604}
+      \strng{fullhash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{fullhashraw}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{bibnamehash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{authorbibnamehash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{authornamehash}{fcec9bb019a48f994cf390066d6aa604}
+      \strng{authorfullhash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{authorfullhashraw}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e42374}
+      \field{journaltitle}{JMIR Serious Games}
+      \field{langid}{english}
+      \field{title}{Comparison of Exergames Versus Conventional Exercises on the Health Benefits of Older Adults: Systematic Review With Meta-Analysis of Randomized Controlled Trials}
+      \field{volume}{11}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.2196/42374
+      \endverb
+    \endentry
+    \entry{CortesGarcia2025}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=96e80efcf849758ca2ed66b684ba431a}{%
+           family={Cortés-García},
+           familyi={C\bibinithyphendelim G\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5de5cc80bf415dc32d118c1c1d22325}{%
+           family={Rosales-Luengas},
+           familyi={R\bibinithyphendelim L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e6b35635646fc9d55bd160a273287373}{%
+           family={Rangel-Popoca},
+           familyi={R\bibinithyphendelim P\bibinitperiod},
+           given={S.\bibnamedelimi J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9c082ffbd9e9451b841ad8a0b1e886f}{%
+           family={Salazar},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9a3728dcc2397d1bab78a791b51779b}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0fceb8101a2726c8f843634ff1877b1d}{%
+           family={Lozano},
+           familyi={L\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{08320286bd14b3834255e6a965c0e610}
+      \strng{fullhash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{fullhashraw}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{bibnamehash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{authorbibnamehash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{authornamehash}{08320286bd14b3834255e6a965c0e610}
+      \strng{authorfullhash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{authorfullhashraw}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5964}
+      \field{journaltitle}{Sensors}
+      \field{langid}{english}
+      \field{number}{19}
+      \field{title}{Virtual environment for rehabilitation of upper distal limb using a haptic device with adaptive impedance control and neural compensation: A preliminary proposal}
+      \field{volume}{25}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.3390/s25195964
+      \endverb
+    \endentry
+    \entry{DanousisGoumopoulos2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a16ea3ee732d005824b4367633fb5131}{%
+           family={Danousis},
+           familyi={D\bibinitperiod},
+           given={Michail},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6790b9a7549269a1856446f43031946a}{%
+           family={Goumopoulos},
+           familyi={G\bibinitperiod},
+           given={Christos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{fullhash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{fullhashraw}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{bibnamehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authorbibnamehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authornamehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authorfullhash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authorfullhashraw}{c569b1e4d7ebe3dffc238307dc71f996}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{59}
+      \field{journaltitle}{Informatics}
+      \field{langid}{english}
+      \field{number}{3}
+      \field{title}{A Machine-Learning-Based Motor and Cognitive Assessment Tool Using In-Game Data from the {GAME2AWE} Platform}
+      \field{volume}{10}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.3390/informatics10030059
+      \endverb
+    \endentry
+    \entry{Davis1989}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dcb59a9c9bf67cc1c74d13fb3a9f33a7}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Fred\bibnamedelima D.},
+           giveni={F\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{fullhash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{fullhashraw}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{bibnamehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authorbibnamehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authornamehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authorfullhash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authorfullhashraw}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{MIS Quarterly}
+      \field{langid}{english}
+      \field{number}{3}
+      \field{title}{Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology}
+      \field{volume}{13}
+      \field{year}{1989}
+      \field{pages}{319\bibrangedash 340}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.2307/249008
+      \endverb
+    \endentry
+    \entry{DayanidhiValeroCuevas2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=abd38c65e544905a66e6985b489cc849}{%
+           family={Dayanidhi},
+           familyi={D\bibinitperiod},
+           given={Sudarshan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5b803d266fd161be0fbfe3590a6c95b}{%
+           family={Valero-Cuevas},
+           familyi={V\bibinithyphendelim C\bibinitperiod},
+           given={Francisco\bibnamedelima J.},
+           giveni={F\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{fullhash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{fullhashraw}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{bibnamehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authorbibnamehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authornamehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authorfullhash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authorfullhashraw}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journals of Gerontology: Series A, Biological Sciences and Medical Sciences}
+      \field{langid}{english}
+      \field{number}{9}
+      \field{title}{Dexterous Manipulation Is Poorer at Older Ages and Is Dissociated from Decline of Hand Strength}
+      \field{volume}{69}
+      \field{year}{2014}
+      \field{pages}{1139\bibrangedash 1145}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1093/gerona/glu025
+      \endverb
+    \endentry
+    \entry{DuqueFernandez2022}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=26c63dc4fc4a373f30875ffc200b5c7b}{%
+           family={Duque-Fernández},
+           familyi={D\bibinithyphendelim F\bibinitperiod},
+           given={Leonor\bibnamedelima Mariana},
+           giveni={L\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=104d9c851f2cdbe649b37019d20d564d}{%
+           family={Cornejo},
+           familyi={C\bibinitperiod},
+           given={Raymundo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d0b0c09297785fae695c0cc0ebf1536}{%
+           family={Ornelas-Contreras},
+           familyi={O\bibinithyphendelim C\bibinitperiod},
+           given={Martha},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fbf008237e163ca52cd4fe782b573a58}{%
+           family={Benavides-Pando},
+           familyi={B\bibinithyphendelim P\bibinitperiod},
+           given={Elia\bibnamedelima Verónica},
+           giveni={E\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55eaad4e1c53ba5446a01893caa02367}{%
+           family={Ordoñez-Medina},
+           familyi={O\bibinithyphendelim M\bibinitperiod},
+           given={Oscar\bibnamedelima Eduardo},
+           giveni={O\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dc0be215661d294a0f34a26c27a62788}
+      \strng{fullhash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{fullhashraw}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{bibnamehash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{authorbibnamehash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{authornamehash}{dc0be215661d294a0f34a26c27a62788}
+      \strng{authorfullhash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{authorfullhashraw}{392ab34e714c0645b18c08f19b02a4d1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Caribeña de Investigación Educativa}
+      \field{langid}{spanish}
+      \field{number}{1}
+      \field{title}{Actividad física con videojuegos serios para adultos mayores}
+      \field{volume}{6}
+      \field{year}{2022}
+      \field{pages}{104\bibrangedash 119}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.32541/recie.2022.v6i1.pp104-119
+      \endverb
+    \endentry
+    \entry{Hai2022}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=7ee1ae17b8608d6adf8a68990d29ec6e}{%
+           family={Hai},
+           familyi={H\bibinitperiod},
+           given={Lagan},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0299214ebe84613c245b2a03b12206a9}{%
+           family={Hou},
+           familyi={H\bibinitperiod},
+           given={Hai-Yan},
+           giveni={H\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aaf38c8850d39acae20968b773171982}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Chen},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=509ca9acc207e73fa16b9f8902926f06}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Hui-Jie},
+           giveni={H\bibinithyphendelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fd8ed47fb9aebc2c4324d39eb28269af}
+      \strng{fullhash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{fullhashraw}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{bibnamehash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{authorbibnamehash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{authornamehash}{fd8ed47fb9aebc2c4324d39eb28269af}
+      \strng{authorfullhash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{authorfullhashraw}{d7e6977b557d82f308dc932b4dfaaa13}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Games for Health Journal}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{The Effect of Exergame Training on Physical Functioning of Healthy Older Adults: A Meta-Analysis}
+      \field{volume}{11}
+      \field{year}{2022}
+      \field{pages}{207\bibrangedash 224}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1089/g4h.2021.0173
+      \endverb
+    \endentry
+    \entry{HarrisRogers2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=591890739fbe2ca65fe942f1ac379ba3}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Maurita\bibnamedelima T.},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c15c43c50b8500dbce2344b10305d6e}{%
+           family={Rogers},
+           familyi={R\bibinitperiod},
+           given={Wendy\bibnamedelima A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{fullhash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{fullhashraw}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{bibnamehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authorbibnamehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authornamehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authorfullhash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authorfullhashraw}{ffcfe140bccc1567e81fa9de93e02072}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ageing \& Society}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{Developing a Healthcare Technology Acceptance Model ({H-TAM}) for Older Adults with Hypertension}
+      \field{volume}{43}
+      \field{year}{2023}
+      \field{pages}{814\bibrangedash 834}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1017/S0144686X21001069
+      \endverb
+    \endentry
+    \entry{Holm1979}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=23b6a8c4d3d9710bb3b84d15d65dc86e}{%
+           family={Holm},
+           familyi={H\bibinitperiod},
+           given={Sture},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{fullhash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{fullhashraw}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{bibnamehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authorbibnamehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authornamehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authorfullhash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authorfullhashraw}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scandinavian Journal of Statistics}
+      \field{langid}{english}
+      \field{number}{2}
+      \field{title}{A Simple Sequentially Rejective Multiple Test Procedure}
+      \field{volume}{6}
+      \field{year}{1979}
+      \field{pages}{65\bibrangedash 70}
+      \range{pages}{6}
+    \endentry
+    \entry{Huber2021}{inbook}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d2763921e6839628ad2ca0a86fd05897}{%
+           family={Huber},
+           familyi={H\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=df363a39b5b906e9677565528b81f52e}{%
+           family={Mertes},
+           familyi={M\bibinitperiod},
+           given={Silvan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b57120d7a7a0de7a25623afbd99da803}{%
+           family={Rangelova},
+           familyi={R\bibinitperiod},
+           given={Stanislava},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=34dd129d6378b1d9d640e985a46a4f88}{%
+           family={Flutura},
+           familyi={F\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bf3d531a0e02060710083ecd5dd89b8d}{%
+           family={André},
+           familyi={A\bibinitperiod},
+           given={Elisabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{24f6989f32f115badcae6a104785e341}
+      \strng{fullhash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{fullhashraw}{764427a30a5fa261e134989f5d3321ad}
+      \strng{bibnamehash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{authorbibnamehash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{authornamehash}{24f6989f32f115badcae6a104785e341}
+      \strng{authorfullhash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{authorfullhashraw}{764427a30a5fa261e134989f5d3321ad}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{2021 IEEE Symposium Series on Computational Intelligence (SSCI)}}
+      \field{langid}{english}
+      \field{title}{Dynamic Difficulty Adjustment in Virtual Reality Exergames through Experience-driven Procedural Content Generation}
+      \field{year}{2021}
+      \field{pages}{1\bibrangedash 8}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/SSCI50451.2021.9660086
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2108.08762
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2108.08762
+      \endverb
+    \endentry
+    \entry{INEGI2021}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=148785b56bfec7ae2ca446233b8c9322}{%
+           family={{Instituto Nacional de Estadística y Geografía}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=07f82547efad7896cad6336c74fb102f}{%
+           family={{INEGI}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{fullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{fullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{bibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{authorbibnamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authornamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{shortauthorbibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthornamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhashraw}{07f82547efad7896cad6336c74fb102f}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{Censo de {Población} y {Vivienda} 2020}
+      \field{urlday}{18}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.inegi.org.mx/programas/ccpv/2020/
+      \endverb
+      \verb{url}
+      \verb https://www.inegi.org.mx/programas/ccpv/2020/
+      \endverb
+    \endentry
+    \entry{INEGI2026a}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=148785b56bfec7ae2ca446233b8c9322}{%
+           family={{Instituto Nacional de Estadística y Geografía}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=07f82547efad7896cad6336c74fb102f}{%
+           family={{INEGI}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{fullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{fullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{bibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{authorbibnamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authornamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{shortauthorbibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthornamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhashraw}{07f82547efad7896cad6336c74fb102f}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{Resultados de la {Encuesta Intercensal} 2025. {Estados Unidos Mexicanos}}
+      \field{urlday}{3}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.inegi.org.mx/contenidos/programas/eic/2025/doc/eic2025_presentacion_00.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.inegi.org.mx/contenidos/programas/eic/2025/doc/eic2025_presentacion_00.pdf
+      \endverb
+    \endentry
+    \entry{INEGI2026b}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=148785b56bfec7ae2ca446233b8c9322}{%
+           family={{Instituto Nacional de Estadística y Geografía}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=07f82547efad7896cad6336c74fb102f}{%
+           family={{INEGI}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{fullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{fullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{bibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{authorbibnamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authornamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{shortauthorbibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthornamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhashraw}{07f82547efad7896cad6336c74fb102f}
+      \field{extraname}{3}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{day}{16}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{title}{Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares ({ENDUTIH}) 2025}
+      \field{titleaddon}{Reporte de resultados 19/26}
+      \field{urlday}{3}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf
+      \endverb
+    \endentry
+    \entry{Kaplan2018}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=01efab6f7d689be628f02bc868262745}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Oral},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=679b293c68b493402b3c70a80adce48c}{%
+           family={Yamamoto},
+           familyi={Y\bibinitperiod},
+           given={Goshiro},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=db5ddeca43552aaaa67b79b2784aad1f}{%
+           family={Taketomi},
+           familyi={T\bibinitperiod},
+           given={Takafumi},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e239c53df5fc80d2b9d9b7873c777e1c}{%
+           family={Plopski},
+           familyi={P\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c3694e09d08b9f465f39a6d87e75425}{%
+           family={Sandor},
+           familyi={S\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0827fe60578494a531607ae22130c6e3}{%
+           family={Kato},
+           familyi={K\bibinitperiod},
+           given={Hirokazu},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2e1821be0dc0d39387fcca7e29dc26d}
+      \strng{fullhash}{3e2170856c704108a830a41b2088dc54}
+      \strng{fullhashraw}{3e2170856c704108a830a41b2088dc54}
+      \strng{bibnamehash}{3e2170856c704108a830a41b2088dc54}
+      \strng{authorbibnamehash}{3e2170856c704108a830a41b2088dc54}
+      \strng{authornamehash}{e2e1821be0dc0d39387fcca7e29dc26d}
+      \strng{authorfullhash}{3e2170856c704108a830a41b2088dc54}
+      \strng{authorfullhashraw}{3e2170856c704108a830a41b2088dc54}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{59}
+      \field{journaltitle}{Computers}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{Exergame Experience of Young and Old Individuals Under Different Difficulty Adjustment Methods}
+      \field{volume}{7}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.3390/computers7040059
+      \endverb
+    \endentry
+    \entry{Marchal2008}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b32cf06c430291cd26ac4d934d9a6a7f}{%
+           family={Marchal-Crespo},
+           familyi={M\bibinithyphendelim C\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d0b6b87745929a525e33aa21bdaa60d}{%
+           family={Reinkensmeyer},
+           familyi={R\bibinitperiod},
+           given={David\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{fullhash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{fullhashraw}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{bibnamehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authorbibnamehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authornamehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authorfullhash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authorfullhashraw}{949bf1285b2d36e5956acc7951e285fb}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Motor Behavior}
+      \field{langid}{english}
+      \field{number}{6}
+      \field{title}{The Effect of Haptic Guidance, Aging, and Initial Skill Level on Motor Learning of a Steering Task}
+      \field{volume}{40}
+      \field{year}{2008}
+      \field{pages}{545\bibrangedash 557}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.3200/JMBR.40.6.545-557
+      \endverb
+    \endentry
+    \entry{MunozOrtiz2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=4c381aece2ddb25b3551c9ebdcff6795}{%
+           family={Muñoz-Ortiz},
+           familyi={M\bibinithyphendelim O\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ea6b9e07b52dd5cb8ea1b452ac624e73}{%
+           family={Martínez-Martínez},
+           familyi={M\bibinithyphendelim M\bibinitperiod},
+           given={Gemma\bibnamedelima Mayte},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6aeb963df4ed3173e278698eda71ce5}{%
+           family={Jarillo-Silva},
+           familyi={J\bibinithyphendelim S\bibinitperiod},
+           given={Alejandro},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce31bca4929a32df761d8e62941a8b07}{%
+           family={Pérez-Estudillo},
+           familyi={P\bibinithyphendelim E\bibinitperiod},
+           given={Cesar\bibnamedelima Antonio},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a0e2562d2ebc863b73f49db1ebc645ee}
+      \strng{fullhash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{fullhashraw}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{bibnamehash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{authorbibnamehash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{authornamehash}{a0e2562d2ebc863b73f49db1ebc645ee}
+      \strng{authorfullhash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{authorfullhashraw}{681dee6fa45057127ab5f702ef10dae6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e545}
+      \field{journaltitle}{Sanus}
+      \field{langid}{spanish}
+      \field{number}{21}
+      \field{title}{Deterioro cognitivo y reserva cognitiva en una comunidad rural del Estado de Oaxaca, México}
+      \field{volume}{10}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.36789/sanusrevenf..vi21.545
+      \endverb
+    \endentry
+    \entry{MurcianoHueso2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=53d537b6ef09418706d2d523e32c8364}{%
+           family={Murciano-Hueso},
+           familyi={M\bibinithyphendelim H\bibinitperiod},
+           given={Alicia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5e4e4b4a6dab708564cb0e523e298d9}{%
+           family={Martín-García},
+           familyi={M\bibinithyphendelim G\bibinitperiod},
+           given={Antonio\bibnamedelima Víctor},
+           giveni={A\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb10f2b93e1c8a15aebe72d99a2c72ec}{%
+           family={Torrijos-Fincias},
+           familyi={T\bibinithyphendelim F\bibinitperiod},
+           given={Patricia},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{fullhash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{fullhashraw}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{bibnamehash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{authorbibnamehash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{authornamehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{authorfullhash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{authorfullhashraw}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Española de Geriatría y Gerontología}
+      \field{langid}{spanish}
+      \field{number}{2}
+      \field{title}{Revisión sistemática de aceptación de la tecnología digital en personas mayores. Perspectiva de los modelos {TAM}}
+      \field{volume}{57}
+      \field{year}{2022}
+      \field{pages}{105\bibrangedash 117}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1016/j.regg.2022.01.004
+      \endverb
+    \endentry
+    \entry{MurcianoHueso2026}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=53d537b6ef09418706d2d523e32c8364}{%
+           family={Murciano-Hueso},
+           familyi={M\bibinithyphendelim H\bibinitperiod},
+           given={Alicia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb10f2b93e1c8a15aebe72d99a2c72ec}{%
+           family={Torrijos-Fincias},
+           familyi={T\bibinithyphendelim F\bibinitperiod},
+           given={Patricia},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5e4e4b4a6dab708564cb0e523e298d9}{%
+           family={Martín-García},
+           familyi={M\bibinithyphendelim G\bibinitperiod},
+           given={Antonio\bibnamedelima Víctor},
+           giveni={A\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{fullhash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{fullhashraw}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{bibnamehash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{authorbibnamehash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{authornamehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{authorfullhash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{authorfullhashraw}{dda27c8fe59bb2ef55767af8b526f513}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{10}
+      \field{journaltitle}{Pixel-Bit. Revista de Medios y Educación}
+      \field{langid}{spanish}
+      \field{title}{Percepción tecnológica y experiencias emocionales de los adultos mayores en el uso de recursos digitales}
+      \field{volume}{75}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.12795/pixelbit.116899
+      \endverb
+    \endentry
+    \entry{WHO2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5b1551aad81d4130cd5a1bb90cf506c1}{%
+           family={{Organización Mundial de la Salud}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{fullhash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{fullhashraw}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{bibnamehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authorbibnamehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authornamehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authorfullhash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authorfullhashraw}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Envejecimiento y salud}
+      \field{urlday}{22}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.who.int/es/news-room/fact-sheets/detail/ageing-and-health
+      \endverb
+      \verb{url}
+      \verb https://www.who.int/es/news-room/fact-sheets/detail/ageing-and-health
+      \endverb
+    \endentry
+    \entry{PachecoBarrios2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=0c6adfbfe810a1c908c0f47358b34f0f}{%
+           family={Pacheco-Barrios},
+           familyi={P\bibinithyphendelim B\bibinitperiod},
+           given={Kevin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bf0b8dd90e652698365bcc91742bcd1}{%
+           family={Ortega-Márquez},
+           familyi={O\bibinithyphendelim M\bibinitperiod},
+           given={Jorge},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e79e42d9b8a3841de9a07c5077ac9602}{%
+           family={Fregni},
+           familyi={F\bibinitperiod},
+           given={Felipe},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{32397f7d91a287ff16f92bbf2dd3ee06}
+      \strng{fullhash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{fullhashraw}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{bibnamehash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{authorbibnamehash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{authornamehash}{32397f7d91a287ff16f92bbf2dd3ee06}
+      \strng{authorfullhash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{authorfullhashraw}{8ac09dd482be826df1685a03204fc3f9}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{2802}
+      \field{journaltitle}{Biomedicines}
+      \field{langid}{english}
+      \field{number}{12}
+      \field{title}{Haptic technology: Exploring its underexplored clinical applications---A systematic review}
+      \field{volume}{12}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.3390/biomedicines12122802
+      \endverb
+    \endentry
+    \entry{QiuLuximon2025}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=18473dcf2b5936a70f902b1b1fadaef8}{%
+           family={Qiu},
+           familyi={Q\bibinitperiod},
+           given={Yuyan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f0a97fcf84d0cb5ab07a745358a98ebc}{%
+           family={Luximon},
+           familyi={L\bibinitperiod},
+           given={Yan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{fullhash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{fullhashraw}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{bibnamehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authorbibnamehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authornamehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authorfullhash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authorfullhashraw}{e2838dc477314ef0fae9475ed167ba35}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{3711}
+      \field{journaltitle}{Applied Sciences}
+      \field{langid}{english}
+      \field{number}{7}
+      \field{title}{Analysis of Postures, Perceived Physical Safety, and Technology Acceptance of Immersive Exergames Among Older Adults}
+      \field{volume}{15}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.3390/app15073711
+      \endverb
+    \endentry
+    \entry{RamirezFernandez2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9538b1a7029f21cadb2cdd97cba2b234}{%
+           family={Ramírez-Fernández},
+           familyi={R\bibinithyphendelim F\bibinitperiod},
+           given={Cristina},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9fef907011a17f31159c9fa3976aea08}{%
+           family={Morán},
+           familyi={M\bibinitperiod},
+           given={Alberto\bibnamedelima L.},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7a6a2bf36438e1dfe3a79c62a493ff47}{%
+           family={García-Canseco},
+           familyi={G\bibinithyphendelim C\bibinitperiod},
+           given={Eloísa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3401e070a2f7d74b3519f82829db2360}
+      \strng{fullhash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{fullhashraw}{05dab41361759bbc23730a812a0ea17c}
+      \strng{bibnamehash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{authorbibnamehash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{authornamehash}{3401e070a2f7d74b3519f82829db2360}
+      \strng{authorfullhash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{authorfullhashraw}{05dab41361759bbc23730a812a0ea17c}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e3}
+      \field{journaltitle}{EAI Endorsed Transactions on Pervasive Health and Technology}
+      \field{langid}{english}
+      \field{number}{2}
+      \field{title}{Haptic Feedback in Motor Hand Virtual Therapy Increases Precision and Generates Less Mental Workload}
+      \field{volume}{1}
+      \field{year}{2015}
+      \verb{doi}
+      \verb 10.4108/icst.pervasivehealth.2015.260242
+      \endverb
+    \endentry
+    \entry{Schmidt2025}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=8bfe590b4733095f833936f285f39e36}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Snezna\bibnamedelima Bizilj},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6c8b8a162b16e32138b307208653f26}{%
+           family={Isbel},
+           familyi={I\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fa0f6ebdb4a720380a0ba1f3fccf2b86}{%
+           family={John},
+           familyi={J\bibinitperiod},
+           given={Blooma},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0dccc21f9a43683da98e7d2bfd7dc36b}{%
+           family={Subramanian},
+           familyi={S\bibinitperiod},
+           given={Ramanathan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a56d03da3cf82a71f5a47047f46964b8}{%
+           family={D'Cunha},
+           familyi={D\bibinitperiod},
+           given={Nathan\bibnamedelima Martin},
+           giveni={N\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e43d56f6acdd9ca694aed643a5af13ae}
+      \strng{fullhash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{fullhashraw}{0905cf3689f29612b0522e991c087d2a}
+      \strng{bibnamehash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{authorbibnamehash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{authornamehash}{e43d56f6acdd9ca694aed643a5af13ae}
+      \strng{authorfullhash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{authorfullhashraw}{0905cf3689f29612b0522e991c087d2a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e78229}
+      \field{journaltitle}{JMIR Aging}
+      \field{langid}{english}
+      \field{title}{Examining Technology Perspectives of Older Adults With Mild Cognitive Impairment: Scoping Review}
+      \field{volume}{8}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.2196/78229
+      \endverb
+    \endentry
+    \entry{Vanacken2010}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=93e0288d9ba61e1ea35e8c80e9b799e2}{%
+           family={Vanacken},
+           familyi={V\bibinitperiod},
+           given={Lode},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e1d94e90fb1ed75044af654ff78e41df}{%
+           family={De\bibnamedelima Boeck},
+           familyi={D\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Joan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fdcdbf70ab8110e6c8c0377e76c57943}{%
+           family={Coninx},
+           familyi={C\bibinitperiod},
+           given={Karin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=41f4cb7f1e033c8478bfbfb89a31ca6e}{%
+           family={Nordahl},
+           familyi={N\bibinitperiod},
+           given={Rolf},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f48b608ed6d87e1dd847b85c9e0efc35}{%
+           family={Serafin},
+           familyi={S\bibinitperiod},
+           given={Stefania},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2d12b66ae179ebb15b8454c4c0fbdd60}{%
+           family={Fontana},
+           familyi={F\bibinitperiod},
+           given={Federico},
+           giveni={F\bibinitperiod}}}%
+        {{hash=c19c3e14c69688fa682e429affeaa720}{%
+           family={Brewster},
+           familyi={B\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{8e4f33247d01e78a79731077549f6bdb}
+      \strng{fullhash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{fullhashraw}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{bibnamehash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{authorbibnamehash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{authornamehash}{8e4f33247d01e78a79731077549f6bdb}
+      \strng{authorfullhash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{authorfullhashraw}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{editorbibnamehash}{51c64fffdc2967424bf39c212ca69733}
+      \strng{editornamehash}{a8a19a5b77d8f6e86ac9d524e89bbb95}
+      \strng{editorfullhash}{51c64fffdc2967424bf39c212ca69733}
+      \strng{editorfullhashraw}{51c64fffdc2967424bf39c212ca69733}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Haptic and Audio Interaction Design: 5th International Workshop, HAID 2010}}
+      \field{langid}{english}
+      \field{number}{6306}
+      \field{series}{Lecture Notes in Computer Science}
+      \field{title}{The {Phantom} versus the {Falcon}: Force Feedback Magnitude Effects on User's Performance during Target Acquisition}
+      \field{year}{2010}
+      \field{pages}{179\bibrangedash 188}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1007/978-3-642-15841-4_19
+      \endverb
+    \endentry
+    \entry{Venkatesh2003}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=f13fa051c2955b3440b2021e4d99806e}{%
+           family={Venkatesh},
+           familyi={V\bibinitperiod},
+           given={Viswanath},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ee75a345ff97bd746c38802e3c42931d}{%
+           family={Morris},
+           familyi={M\bibinitperiod},
+           given={Michael\bibnamedelima G.},
+           giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d2c8281723cc309c9a0ca78c64e1eb12}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Gordon\bibnamedelima B.},
+           giveni={G\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcb59a9c9bf67cc1c74d13fb3a9f33a7}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Fred\bibnamedelima D.},
+           giveni={F\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d089f8599fb5c4e21641f0a612a29d31}
+      \strng{fullhash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{fullhashraw}{f79e058f787d9e3fde994c690963e5af}
+      \strng{bibnamehash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{authorbibnamehash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{authornamehash}{d089f8599fb5c4e21641f0a612a29d31}
+      \strng{authorfullhash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{authorfullhashraw}{f79e058f787d9e3fde994c690963e5af}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{MIS Quarterly}
+      \field{langid}{english}
+      \field{number}{3}
+      \field{title}{User Acceptance of Information Technology: Toward a Unified View}
+      \field{volume}{27}
+      \field{year}{2003}
+      \field{pages}{425\bibrangedash 478}
+      \range{pages}{54}
+      \verb{doi}
+      \verb 10.2307/30036540
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{3DSystemsTouch}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b155e62a7e1b9b7ac446dbd3366a84cc}{%
+           family={{3D Systems}},
+           familyi={3\bibinitperiod}}}%
+      }
+      \strng{namehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{fullhash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{fullhashraw}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{bibnamehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authorbibnamehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authornamehash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authorfullhash}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \strng{authorfullhashraw}{b155e62a7e1b9b7ac446dbd3366a84cc}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{Touch Haptic Device}
+      \field{urlday}{26}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.3dsystems.com/haptics-devices/touch
+      \endverb
+      \verb{url}
+      \verb https://www.3dsystems.com/haptics-devices/touch
+      \endverb
+    \endentry
+    \entry{ChenChan2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=89000e53e1b796d08aec88db79b94714}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Ke},
+           giveni={K\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=38bd3fc22c8cb39179885513c0b9074f}{%
+           family={Chan},
+           familyi={C\bibinitperiod},
+           given={Alan\bibnamedelimb Hoi\bibnamedelima Shou},
+           giveni={A\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{fullhash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{fullhashraw}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{bibnamehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authorbibnamehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authornamehash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authorfullhash}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \strng{authorfullhashraw}{e7c8d054606fdeb5fbae6df0e87b7fdc}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ergonomics}
+      \field{langid}{english}
+      \field{number}{5}
+      \field{title}{Gerontechnology Acceptance by Elderly {Hong Kong Chinese}: A Senior Technology Acceptance Model ({STAM})}
+      \field{volume}{57}
+      \field{year}{2014}
+      \field{pages}{635\bibrangedash 652}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1080/00140139.2014.895855
+      \endverb
+    \endentry
+    \entry{ChenX2023}{article}{}{}
+      \name{author}{10}{}{%
+        {{un=1,uniquepart=given,hash=c6649d02b24225ca4c9012cee6c790de}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=2d3ca9e768acaf462df8bda795ff0181}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Lina},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8ee30c3df8567c05e12589d44c35168}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={Hui},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc3d0afac30a463f9076b38631b4eff3}{%
+           family={Ning},
+           familyi={N\bibinitperiod},
+           given={Hongting},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99051f1ade6e937757b3e9e4db60c4c2}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Shuang},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=821e232fe91c38fbbe2ba294747e2eef}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Mingyue},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81c01dad4e12f080ce179450668ef97b}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Dian},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f58b439784c8b279ab278ab57caf4222}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Yifei},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c000f2d686c6fa4b94d8431f81320b45}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f1e33032cdd17c1c4c17fe05bd0772d}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fcec9bb019a48f994cf390066d6aa604}
+      \strng{fullhash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{fullhashraw}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{bibnamehash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{authorbibnamehash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{authornamehash}{fcec9bb019a48f994cf390066d6aa604}
+      \strng{authorfullhash}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \strng{authorfullhashraw}{a0b8d6ef5859a8ea5f6032982fa65cfd}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e42374}
+      \field{journaltitle}{JMIR Serious Games}
+      \field{langid}{english}
+      \field{title}{Comparison of Exergames Versus Conventional Exercises on the Health Benefits of Older Adults: Systematic Review With Meta-Analysis of Randomized Controlled Trials}
+      \field{volume}{11}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.2196/42374
+      \endverb
+    \endentry
+    \entry{CortesGarcia2025}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=96e80efcf849758ca2ed66b684ba431a}{%
+           family={Cortés-García},
+           familyi={C\bibinithyphendelim G\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5de5cc80bf415dc32d118c1c1d22325}{%
+           family={Rosales-Luengas},
+           familyi={R\bibinithyphendelim L\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e6b35635646fc9d55bd160a273287373}{%
+           family={Rangel-Popoca},
+           familyi={R\bibinithyphendelim P\bibinitperiod},
+           given={S.\bibnamedelimi J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9c082ffbd9e9451b841ad8a0b1e886f}{%
+           family={Salazar},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9a3728dcc2397d1bab78a791b51779b}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0fceb8101a2726c8f843634ff1877b1d}{%
+           family={Lozano},
+           familyi={L\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{08320286bd14b3834255e6a965c0e610}
+      \strng{fullhash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{fullhashraw}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{bibnamehash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{authorbibnamehash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{authornamehash}{08320286bd14b3834255e6a965c0e610}
+      \strng{authorfullhash}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \strng{authorfullhashraw}{604a2a2d359f339007f9f1bd49d0bd6c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5964}
+      \field{journaltitle}{Sensors}
+      \field{langid}{english}
+      \field{number}{19}
+      \field{title}{Virtual environment for rehabilitation of upper distal limb using a haptic device with adaptive impedance control and neural compensation: A preliminary proposal}
+      \field{volume}{25}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.3390/s25195964
+      \endverb
+    \endentry
+    \entry{DanousisGoumopoulos2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a16ea3ee732d005824b4367633fb5131}{%
+           family={Danousis},
+           familyi={D\bibinitperiod},
+           given={Michail},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6790b9a7549269a1856446f43031946a}{%
+           family={Goumopoulos},
+           familyi={G\bibinitperiod},
+           given={Christos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{fullhash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{fullhashraw}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{bibnamehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authorbibnamehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authornamehash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authorfullhash}{c569b1e4d7ebe3dffc238307dc71f996}
+      \strng{authorfullhashraw}{c569b1e4d7ebe3dffc238307dc71f996}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{59}
+      \field{journaltitle}{Informatics}
+      \field{langid}{english}
+      \field{number}{3}
+      \field{title}{A Machine-Learning-Based Motor and Cognitive Assessment Tool Using In-Game Data from the {GAME2AWE} Platform}
+      \field{volume}{10}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.3390/informatics10030059
+      \endverb
+    \endentry
+    \entry{Davis1989}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dcb59a9c9bf67cc1c74d13fb3a9f33a7}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Fred\bibnamedelima D.},
+           giveni={F\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{fullhash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{fullhashraw}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{bibnamehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authorbibnamehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authornamehash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authorfullhash}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \strng{authorfullhashraw}{dcb59a9c9bf67cc1c74d13fb3a9f33a7}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{MIS Quarterly}
+      \field{langid}{english}
+      \field{number}{3}
+      \field{title}{Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology}
+      \field{volume}{13}
+      \field{year}{1989}
+      \field{pages}{319\bibrangedash 340}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.2307/249008
+      \endverb
+    \endentry
+    \entry{DayanidhiValeroCuevas2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=abd38c65e544905a66e6985b489cc849}{%
+           family={Dayanidhi},
+           familyi={D\bibinitperiod},
+           given={Sudarshan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5b803d266fd161be0fbfe3590a6c95b}{%
+           family={Valero-Cuevas},
+           familyi={V\bibinithyphendelim C\bibinitperiod},
+           given={Francisco\bibnamedelima J.},
+           giveni={F\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{fullhash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{fullhashraw}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{bibnamehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authorbibnamehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authornamehash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authorfullhash}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \strng{authorfullhashraw}{b555747ed0c55a6af6b4c8d67fd88b97}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journals of Gerontology: Series A, Biological Sciences and Medical Sciences}
+      \field{langid}{english}
+      \field{number}{9}
+      \field{title}{Dexterous Manipulation Is Poorer at Older Ages and Is Dissociated from Decline of Hand Strength}
+      \field{volume}{69}
+      \field{year}{2014}
+      \field{pages}{1139\bibrangedash 1145}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1093/gerona/glu025
+      \endverb
+    \endentry
+    \entry{DuqueFernandez2022}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=26c63dc4fc4a373f30875ffc200b5c7b}{%
+           family={Duque-Fernández},
+           familyi={D\bibinithyphendelim F\bibinitperiod},
+           given={Leonor\bibnamedelima Mariana},
+           giveni={L\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=104d9c851f2cdbe649b37019d20d564d}{%
+           family={Cornejo},
+           familyi={C\bibinitperiod},
+           given={Raymundo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d0b0c09297785fae695c0cc0ebf1536}{%
+           family={Ornelas-Contreras},
+           familyi={O\bibinithyphendelim C\bibinitperiod},
+           given={Martha},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fbf008237e163ca52cd4fe782b573a58}{%
+           family={Benavides-Pando},
+           familyi={B\bibinithyphendelim P\bibinitperiod},
+           given={Elia\bibnamedelima Verónica},
+           giveni={E\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55eaad4e1c53ba5446a01893caa02367}{%
+           family={Ordoñez-Medina},
+           familyi={O\bibinithyphendelim M\bibinitperiod},
+           given={Oscar\bibnamedelima Eduardo},
+           giveni={O\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dc0be215661d294a0f34a26c27a62788}
+      \strng{fullhash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{fullhashraw}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{bibnamehash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{authorbibnamehash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{authornamehash}{dc0be215661d294a0f34a26c27a62788}
+      \strng{authorfullhash}{392ab34e714c0645b18c08f19b02a4d1}
+      \strng{authorfullhashraw}{392ab34e714c0645b18c08f19b02a4d1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Caribeña de Investigación Educativa}
+      \field{langid}{spanish}
+      \field{number}{1}
+      \field{title}{Actividad física con videojuegos serios para adultos mayores}
+      \field{volume}{6}
+      \field{year}{2022}
+      \field{pages}{104\bibrangedash 119}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.32541/recie.2022.v6i1.pp104-119
+      \endverb
+    \endentry
+    \entry{Hai2022}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=7ee1ae17b8608d6adf8a68990d29ec6e}{%
+           family={Hai},
+           familyi={H\bibinitperiod},
+           given={Lagan},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0299214ebe84613c245b2a03b12206a9}{%
+           family={Hou},
+           familyi={H\bibinitperiod},
+           given={Hai-Yan},
+           giveni={H\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aaf38c8850d39acae20968b773171982}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Chen},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=509ca9acc207e73fa16b9f8902926f06}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Hui-Jie},
+           giveni={H\bibinithyphendelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fd8ed47fb9aebc2c4324d39eb28269af}
+      \strng{fullhash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{fullhashraw}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{bibnamehash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{authorbibnamehash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{authornamehash}{fd8ed47fb9aebc2c4324d39eb28269af}
+      \strng{authorfullhash}{d7e6977b557d82f308dc932b4dfaaa13}
+      \strng{authorfullhashraw}{d7e6977b557d82f308dc932b4dfaaa13}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Games for Health Journal}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{The Effect of Exergame Training on Physical Functioning of Healthy Older Adults: A Meta-Analysis}
+      \field{volume}{11}
+      \field{year}{2022}
+      \field{pages}{207\bibrangedash 224}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1089/g4h.2021.0173
+      \endverb
+    \endentry
+    \entry{HarrisRogers2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=591890739fbe2ca65fe942f1ac379ba3}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Maurita\bibnamedelima T.},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c15c43c50b8500dbce2344b10305d6e}{%
+           family={Rogers},
+           familyi={R\bibinitperiod},
+           given={Wendy\bibnamedelima A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{fullhash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{fullhashraw}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{bibnamehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authorbibnamehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authornamehash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authorfullhash}{ffcfe140bccc1567e81fa9de93e02072}
+      \strng{authorfullhashraw}{ffcfe140bccc1567e81fa9de93e02072}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ageing \& Society}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{Developing a Healthcare Technology Acceptance Model ({H-TAM}) for Older Adults with Hypertension}
+      \field{volume}{43}
+      \field{year}{2023}
+      \field{pages}{814\bibrangedash 834}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1017/S0144686X21001069
+      \endverb
+    \endentry
+    \entry{Holm1979}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=23b6a8c4d3d9710bb3b84d15d65dc86e}{%
+           family={Holm},
+           familyi={H\bibinitperiod},
+           given={Sture},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{fullhash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{fullhashraw}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{bibnamehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authorbibnamehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authornamehash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authorfullhash}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \strng{authorfullhashraw}{23b6a8c4d3d9710bb3b84d15d65dc86e}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scandinavian Journal of Statistics}
+      \field{langid}{english}
+      \field{number}{2}
+      \field{title}{A Simple Sequentially Rejective Multiple Test Procedure}
+      \field{volume}{6}
+      \field{year}{1979}
+      \field{pages}{65\bibrangedash 70}
+      \range{pages}{6}
+    \endentry
+    \entry{Huber2021}{inbook}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d2763921e6839628ad2ca0a86fd05897}{%
+           family={Huber},
+           familyi={H\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=df363a39b5b906e9677565528b81f52e}{%
+           family={Mertes},
+           familyi={M\bibinitperiod},
+           given={Silvan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b57120d7a7a0de7a25623afbd99da803}{%
+           family={Rangelova},
+           familyi={R\bibinitperiod},
+           given={Stanislava},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=34dd129d6378b1d9d640e985a46a4f88}{%
+           family={Flutura},
+           familyi={F\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bf3d531a0e02060710083ecd5dd89b8d}{%
+           family={André},
+           familyi={A\bibinitperiod},
+           given={Elisabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{24f6989f32f115badcae6a104785e341}
+      \strng{fullhash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{fullhashraw}{764427a30a5fa261e134989f5d3321ad}
+      \strng{bibnamehash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{authorbibnamehash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{authornamehash}{24f6989f32f115badcae6a104785e341}
+      \strng{authorfullhash}{764427a30a5fa261e134989f5d3321ad}
+      \strng{authorfullhashraw}{764427a30a5fa261e134989f5d3321ad}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{2021 IEEE Symposium Series on Computational Intelligence (SSCI)}}
+      \field{langid}{english}
+      \field{title}{Dynamic Difficulty Adjustment in Virtual Reality Exergames through Experience-driven Procedural Content Generation}
+      \field{year}{2021}
+      \field{pages}{1\bibrangedash 8}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/SSCI50451.2021.9660086
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2108.08762
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2108.08762
+      \endverb
+    \endentry
+    \entry{INEGI2021}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=148785b56bfec7ae2ca446233b8c9322}{%
+           family={{Instituto Nacional de Estadística y Geografía}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=07f82547efad7896cad6336c74fb102f}{%
+           family={{INEGI}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{fullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{fullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{bibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{authorbibnamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authornamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{shortauthorbibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthornamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhashraw}{07f82547efad7896cad6336c74fb102f}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{Censo de {Población} y {Vivienda} 2020}
+      \field{urlday}{18}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.inegi.org.mx/programas/ccpv/2020/
+      \endverb
+      \verb{url}
+      \verb https://www.inegi.org.mx/programas/ccpv/2020/
+      \endverb
+    \endentry
+    \entry{INEGI2026a}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=148785b56bfec7ae2ca446233b8c9322}{%
+           family={{Instituto Nacional de Estadística y Geografía}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=07f82547efad7896cad6336c74fb102f}{%
+           family={{INEGI}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{fullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{fullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{bibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{authorbibnamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authornamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{shortauthorbibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthornamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhashraw}{07f82547efad7896cad6336c74fb102f}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{Resultados de la {Encuesta Intercensal} 2025. {Estados Unidos Mexicanos}}
+      \field{urlday}{3}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.inegi.org.mx/contenidos/programas/eic/2025/doc/eic2025_presentacion_00.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.inegi.org.mx/contenidos/programas/eic/2025/doc/eic2025_presentacion_00.pdf
+      \endverb
+    \endentry
+    \entry{INEGI2026b}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=148785b56bfec7ae2ca446233b8c9322}{%
+           family={{Instituto Nacional de Estadística y Geografía}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=07f82547efad7896cad6336c74fb102f}{%
+           family={{INEGI}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{fullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{fullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{bibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{authorbibnamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authornamehash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhash}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{authorfullhashraw}{148785b56bfec7ae2ca446233b8c9322}
+      \strng{shortauthorbibnamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthornamehash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhash}{07f82547efad7896cad6336c74fb102f}
+      \strng{shortauthorfullhashraw}{07f82547efad7896cad6336c74fb102f}
+      \field{extraname}{3}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{day}{16}
+      \field{langid}{spanish}
+      \field{month}{6}
+      \field{title}{Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares ({ENDUTIH}) 2025}
+      \field{titleaddon}{Reporte de resultados 19/26}
+      \field{urlday}{3}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf
+      \endverb
+    \endentry
+    \entry{Kaplan2018}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=01efab6f7d689be628f02bc868262745}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Oral},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=679b293c68b493402b3c70a80adce48c}{%
+           family={Yamamoto},
+           familyi={Y\bibinitperiod},
+           given={Goshiro},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=db5ddeca43552aaaa67b79b2784aad1f}{%
+           family={Taketomi},
+           familyi={T\bibinitperiod},
+           given={Takafumi},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e239c53df5fc80d2b9d9b7873c777e1c}{%
+           family={Plopski},
+           familyi={P\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c3694e09d08b9f465f39a6d87e75425}{%
+           family={Sandor},
+           familyi={S\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0827fe60578494a531607ae22130c6e3}{%
+           family={Kato},
+           familyi={K\bibinitperiod},
+           given={Hirokazu},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2e1821be0dc0d39387fcca7e29dc26d}
+      \strng{fullhash}{3e2170856c704108a830a41b2088dc54}
+      \strng{fullhashraw}{3e2170856c704108a830a41b2088dc54}
+      \strng{bibnamehash}{3e2170856c704108a830a41b2088dc54}
+      \strng{authorbibnamehash}{3e2170856c704108a830a41b2088dc54}
+      \strng{authornamehash}{e2e1821be0dc0d39387fcca7e29dc26d}
+      \strng{authorfullhash}{3e2170856c704108a830a41b2088dc54}
+      \strng{authorfullhashraw}{3e2170856c704108a830a41b2088dc54}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{59}
+      \field{journaltitle}{Computers}
+      \field{langid}{english}
+      \field{number}{4}
+      \field{title}{Exergame Experience of Young and Old Individuals Under Different Difficulty Adjustment Methods}
+      \field{volume}{7}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.3390/computers7040059
+      \endverb
+    \endentry
+    \entry{Marchal2008}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b32cf06c430291cd26ac4d934d9a6a7f}{%
+           family={Marchal-Crespo},
+           familyi={M\bibinithyphendelim C\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d0b6b87745929a525e33aa21bdaa60d}{%
+           family={Reinkensmeyer},
+           familyi={R\bibinitperiod},
+           given={David\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{fullhash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{fullhashraw}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{bibnamehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authorbibnamehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authornamehash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authorfullhash}{949bf1285b2d36e5956acc7951e285fb}
+      \strng{authorfullhashraw}{949bf1285b2d36e5956acc7951e285fb}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Motor Behavior}
+      \field{langid}{english}
+      \field{number}{6}
+      \field{title}{The Effect of Haptic Guidance, Aging, and Initial Skill Level on Motor Learning of a Steering Task}
+      \field{volume}{40}
+      \field{year}{2008}
+      \field{pages}{545\bibrangedash 557}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.3200/JMBR.40.6.545-557
+      \endverb
+    \endentry
+    \entry{MunozOrtiz2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=4c381aece2ddb25b3551c9ebdcff6795}{%
+           family={Muñoz-Ortiz},
+           familyi={M\bibinithyphendelim O\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ea6b9e07b52dd5cb8ea1b452ac624e73}{%
+           family={Martínez-Martínez},
+           familyi={M\bibinithyphendelim M\bibinitperiod},
+           given={Gemma\bibnamedelima Mayte},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6aeb963df4ed3173e278698eda71ce5}{%
+           family={Jarillo-Silva},
+           familyi={J\bibinithyphendelim S\bibinitperiod},
+           given={Alejandro},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce31bca4929a32df761d8e62941a8b07}{%
+           family={Pérez-Estudillo},
+           familyi={P\bibinithyphendelim E\bibinitperiod},
+           given={Cesar\bibnamedelima Antonio},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a0e2562d2ebc863b73f49db1ebc645ee}
+      \strng{fullhash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{fullhashraw}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{bibnamehash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{authorbibnamehash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{authornamehash}{a0e2562d2ebc863b73f49db1ebc645ee}
+      \strng{authorfullhash}{681dee6fa45057127ab5f702ef10dae6}
+      \strng{authorfullhashraw}{681dee6fa45057127ab5f702ef10dae6}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e545}
+      \field{journaltitle}{Sanus}
+      \field{langid}{spanish}
+      \field{number}{21}
+      \field{title}{Deterioro cognitivo y reserva cognitiva en una comunidad rural del Estado de Oaxaca, México}
+      \field{volume}{10}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.36789/sanusrevenf..vi21.545
+      \endverb
+    \endentry
+    \entry{MurcianoHueso2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=53d537b6ef09418706d2d523e32c8364}{%
+           family={Murciano-Hueso},
+           familyi={M\bibinithyphendelim H\bibinitperiod},
+           given={Alicia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5e4e4b4a6dab708564cb0e523e298d9}{%
+           family={Martín-García},
+           familyi={M\bibinithyphendelim G\bibinitperiod},
+           given={Antonio\bibnamedelima Víctor},
+           giveni={A\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb10f2b93e1c8a15aebe72d99a2c72ec}{%
+           family={Torrijos-Fincias},
+           familyi={T\bibinithyphendelim F\bibinitperiod},
+           given={Patricia},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{fullhash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{fullhashraw}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{bibnamehash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{authorbibnamehash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{authornamehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{authorfullhash}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \strng{authorfullhashraw}{d7826d25383bc452a9d7c37c3cd85fa4}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Española de Geriatría y Gerontología}
+      \field{langid}{spanish}
+      \field{number}{2}
+      \field{title}{Revisión sistemática de aceptación de la tecnología digital en personas mayores. Perspectiva de los modelos {TAM}}
+      \field{volume}{57}
+      \field{year}{2022}
+      \field{pages}{105\bibrangedash 117}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1016/j.regg.2022.01.004
+      \endverb
+    \endentry
+    \entry{MurcianoHueso2026}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=53d537b6ef09418706d2d523e32c8364}{%
+           family={Murciano-Hueso},
+           familyi={M\bibinithyphendelim H\bibinitperiod},
+           given={Alicia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb10f2b93e1c8a15aebe72d99a2c72ec}{%
+           family={Torrijos-Fincias},
+           familyi={T\bibinithyphendelim F\bibinitperiod},
+           given={Patricia},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5e4e4b4a6dab708564cb0e523e298d9}{%
+           family={Martín-García},
+           familyi={M\bibinithyphendelim G\bibinitperiod},
+           given={Antonio\bibnamedelima Víctor},
+           giveni={A\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{fullhash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{fullhashraw}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{bibnamehash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{authorbibnamehash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{authornamehash}{e11b8615d0d45ea3ab80a5e3efeafc28}
+      \strng{authorfullhash}{dda27c8fe59bb2ef55767af8b526f513}
+      \strng{authorfullhashraw}{dda27c8fe59bb2ef55767af8b526f513}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{10}
+      \field{journaltitle}{Pixel-Bit. Revista de Medios y Educación}
+      \field{langid}{spanish}
+      \field{title}{Percepción tecnológica y experiencias emocionales de los adultos mayores en el uso de recursos digitales}
+      \field{volume}{75}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.12795/pixelbit.116899
+      \endverb
+    \endentry
+    \entry{WHO2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5b1551aad81d4130cd5a1bb90cf506c1}{%
+           family={{Organización Mundial de la Salud}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{fullhash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{fullhashraw}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{bibnamehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authorbibnamehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authornamehash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authorfullhash}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \strng{authorfullhashraw}{5b1551aad81d4130cd5a1bb90cf506c1}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Envejecimiento y salud}
+      \field{urlday}{22}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.who.int/es/news-room/fact-sheets/detail/ageing-and-health
+      \endverb
+      \verb{url}
+      \verb https://www.who.int/es/news-room/fact-sheets/detail/ageing-and-health
+      \endverb
+    \endentry
+    \entry{PachecoBarrios2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=0c6adfbfe810a1c908c0f47358b34f0f}{%
+           family={Pacheco-Barrios},
+           familyi={P\bibinithyphendelim B\bibinitperiod},
+           given={Kevin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bf0b8dd90e652698365bcc91742bcd1}{%
+           family={Ortega-Márquez},
+           familyi={O\bibinithyphendelim M\bibinitperiod},
+           given={Jorge},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e79e42d9b8a3841de9a07c5077ac9602}{%
+           family={Fregni},
+           familyi={F\bibinitperiod},
+           given={Felipe},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{32397f7d91a287ff16f92bbf2dd3ee06}
+      \strng{fullhash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{fullhashraw}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{bibnamehash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{authorbibnamehash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{authornamehash}{32397f7d91a287ff16f92bbf2dd3ee06}
+      \strng{authorfullhash}{8ac09dd482be826df1685a03204fc3f9}
+      \strng{authorfullhashraw}{8ac09dd482be826df1685a03204fc3f9}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{2802}
+      \field{journaltitle}{Biomedicines}
+      \field{langid}{english}
+      \field{number}{12}
+      \field{title}{Haptic technology: Exploring its underexplored clinical applications---A systematic review}
+      \field{volume}{12}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.3390/biomedicines12122802
+      \endverb
+    \endentry
+    \entry{QiuLuximon2025}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=18473dcf2b5936a70f902b1b1fadaef8}{%
+           family={Qiu},
+           familyi={Q\bibinitperiod},
+           given={Yuyan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f0a97fcf84d0cb5ab07a745358a98ebc}{%
+           family={Luximon},
+           familyi={L\bibinitperiod},
+           given={Yan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{fullhash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{fullhashraw}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{bibnamehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authorbibnamehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authornamehash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authorfullhash}{e2838dc477314ef0fae9475ed167ba35}
+      \strng{authorfullhashraw}{e2838dc477314ef0fae9475ed167ba35}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{3711}
+      \field{journaltitle}{Applied Sciences}
+      \field{langid}{english}
+      \field{number}{7}
+      \field{title}{Analysis of Postures, Perceived Physical Safety, and Technology Acceptance of Immersive Exergames Among Older Adults}
+      \field{volume}{15}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.3390/app15073711
+      \endverb
+    \endentry
+    \entry{RamirezFernandez2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9538b1a7029f21cadb2cdd97cba2b234}{%
+           family={Ramírez-Fernández},
+           familyi={R\bibinithyphendelim F\bibinitperiod},
+           given={Cristina},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9fef907011a17f31159c9fa3976aea08}{%
+           family={Morán},
+           familyi={M\bibinitperiod},
+           given={Alberto\bibnamedelima L.},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7a6a2bf36438e1dfe3a79c62a493ff47}{%
+           family={García-Canseco},
+           familyi={G\bibinithyphendelim C\bibinitperiod},
+           given={Eloísa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3401e070a2f7d74b3519f82829db2360}
+      \strng{fullhash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{fullhashraw}{05dab41361759bbc23730a812a0ea17c}
+      \strng{bibnamehash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{authorbibnamehash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{authornamehash}{3401e070a2f7d74b3519f82829db2360}
+      \strng{authorfullhash}{05dab41361759bbc23730a812a0ea17c}
+      \strng{authorfullhashraw}{05dab41361759bbc23730a812a0ea17c}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e3}
+      \field{journaltitle}{EAI Endorsed Transactions on Pervasive Health and Technology}
+      \field{langid}{english}
+      \field{number}{2}
+      \field{title}{Haptic Feedback in Motor Hand Virtual Therapy Increases Precision and Generates Less Mental Workload}
+      \field{volume}{1}
+      \field{year}{2015}
+      \verb{doi}
+      \verb 10.4108/icst.pervasivehealth.2015.260242
+      \endverb
+    \endentry
+    \entry{Schmidt2025}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=8bfe590b4733095f833936f285f39e36}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Snezna\bibnamedelima Bizilj},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6c8b8a162b16e32138b307208653f26}{%
+           family={Isbel},
+           familyi={I\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fa0f6ebdb4a720380a0ba1f3fccf2b86}{%
+           family={John},
+           familyi={J\bibinitperiod},
+           given={Blooma},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0dccc21f9a43683da98e7d2bfd7dc36b}{%
+           family={Subramanian},
+           familyi={S\bibinitperiod},
+           given={Ramanathan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a56d03da3cf82a71f5a47047f46964b8}{%
+           family={D'Cunha},
+           familyi={D\bibinitperiod},
+           given={Nathan\bibnamedelima Martin},
+           giveni={N\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e43d56f6acdd9ca694aed643a5af13ae}
+      \strng{fullhash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{fullhashraw}{0905cf3689f29612b0522e991c087d2a}
+      \strng{bibnamehash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{authorbibnamehash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{authornamehash}{e43d56f6acdd9ca694aed643a5af13ae}
+      \strng{authorfullhash}{0905cf3689f29612b0522e991c087d2a}
+      \strng{authorfullhashraw}{0905cf3689f29612b0522e991c087d2a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{e78229}
+      \field{journaltitle}{JMIR Aging}
+      \field{langid}{english}
+      \field{title}{Examining Technology Perspectives of Older Adults With Mild Cognitive Impairment: Scoping Review}
+      \field{volume}{8}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.2196/78229
+      \endverb
+    \endentry
+    \entry{Vanacken2010}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=93e0288d9ba61e1ea35e8c80e9b799e2}{%
+           family={Vanacken},
+           familyi={V\bibinitperiod},
+           given={Lode},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e1d94e90fb1ed75044af654ff78e41df}{%
+           family={De\bibnamedelima Boeck},
+           familyi={D\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Joan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fdcdbf70ab8110e6c8c0377e76c57943}{%
+           family={Coninx},
+           familyi={C\bibinitperiod},
+           given={Karin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=41f4cb7f1e033c8478bfbfb89a31ca6e}{%
+           family={Nordahl},
+           familyi={N\bibinitperiod},
+           given={Rolf},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f48b608ed6d87e1dd847b85c9e0efc35}{%
+           family={Serafin},
+           familyi={S\bibinitperiod},
+           given={Stefania},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2d12b66ae179ebb15b8454c4c0fbdd60}{%
+           family={Fontana},
+           familyi={F\bibinitperiod},
+           given={Federico},
+           giveni={F\bibinitperiod}}}%
+        {{hash=c19c3e14c69688fa682e429affeaa720}{%
+           family={Brewster},
+           familyi={B\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{8e4f33247d01e78a79731077549f6bdb}
+      \strng{fullhash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{fullhashraw}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{bibnamehash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{authorbibnamehash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{authornamehash}{8e4f33247d01e78a79731077549f6bdb}
+      \strng{authorfullhash}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{authorfullhashraw}{5c4695e26f2ff9a0f3a19dab2b8bfe3c}
+      \strng{editorbibnamehash}{51c64fffdc2967424bf39c212ca69733}
+      \strng{editornamehash}{a8a19a5b77d8f6e86ac9d524e89bbb95}
+      \strng{editorfullhash}{51c64fffdc2967424bf39c212ca69733}
+      \strng{editorfullhashraw}{51c64fffdc2967424bf39c212ca69733}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Haptic and Audio Interaction Design: 5th International Workshop, HAID 2010}}
+      \field{langid}{english}
+      \field{number}{6306}
+      \field{series}{Lecture Notes in Computer Science}
+      \field{title}{The {Phantom} versus the {Falcon}: Force Feedback Magnitude Effects on User's Performance during Target Acquisition}
+      \field{year}{2010}
+      \field{pages}{179\bibrangedash 188}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1007/978-3-642-15841-4_19
+      \endverb
+    \endentry
+    \entry{Venkatesh2003}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=f13fa051c2955b3440b2021e4d99806e}{%
+           family={Venkatesh},
+           familyi={V\bibinitperiod},
+           given={Viswanath},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ee75a345ff97bd746c38802e3c42931d}{%
+           family={Morris},
+           familyi={M\bibinitperiod},
+           given={Michael\bibnamedelima G.},
+           giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d2c8281723cc309c9a0ca78c64e1eb12}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Gordon\bibnamedelima B.},
+           giveni={G\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcb59a9c9bf67cc1c74d13fb3a9f33a7}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Fred\bibnamedelima D.},
+           giveni={F\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d089f8599fb5c4e21641f0a612a29d31}
+      \strng{fullhash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{fullhashraw}{f79e058f787d9e3fde994c690963e5af}
+      \strng{bibnamehash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{authorbibnamehash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{authornamehash}{d089f8599fb5c4e21641f0a612a29d31}
+      \strng{authorfullhash}{f79e058f787d9e3fde994c690963e5af}
+      \strng{authorfullhashraw}{f79e058f787d9e3fde994c690963e5af}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{MIS Quarterly}
+      \field{langid}{english}
+      \field{number}{3}
+      \field{title}{User Acceptance of Information Technology: Toward a Unified View}
+      \field{volume}{27}
+      \field{year}{2003}
+      \field{pages}{425\bibrangedash 478}
+      \range{pages}{54}
+      \verb{doi}
+      \verb 10.2307/30036540
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

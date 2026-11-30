@@ -1,0 +1,129 @@
+% =====================================================================
+%  EJEMPLO RESUELTO: matriz de control de cambios
+%  Anteproyecto del sistema de horarios de exámenes (APEX)
+%
+%  Es un EXTRACTO: muestra observaciones de cada sección y los cuatro
+%  estados posibles. Las acciones, páginas, fechas y cifras son
+%  ilustrativas; no corresponden a una entrega real.
+% =====================================================================
+\documentclass[10pt]{article}
+\usepackage{matrizcambios}
+
+\TituloProyecto{Sistema web para la generación automática de horarios de exámenes en la Universidad de la Sierra Sur: desarrollo y evaluación en una prueba piloto}
+\Tesistas{Manuel Alejandro Pinacho Hernández; Eleazar Jarquín Ramos}
+\Asesores{Asesor 1; Asesor 2}
+\AsesorValida{Asesor 1}
+\Profesor{Profesor de Metodología de la Investigación}
+\VersionRevisada{Versión 1, reporte del 14 de noviembre de 2026}
+\VersionEntregada{Versión 2, 1 de diciembre de 2026}
+\TotalObservaciones{14 (extracto del ejemplo)}
+
+\begin{document}
+
+\EncabezadoMatriz
+{\small\textit{Ejemplo ilustrativo. Las acciones, páginas, fechas y cifras no corresponden a una entrega real.}\par}
+\DatosIdentificacion
+
+\begin{matriz}
+\observacion{P-1}{Prioritaria}
+  {No se define la técnica de solución ni las restricciones del horario en la UNSIS.}
+  {Se agregó la sección 1.2.4 con 9 restricciones obligatorias y 5 deseables, validadas en entrevista con el jefe de Servicios Escolares.\newline
+   Se compararon programación entera, programación con restricciones y un algoritmo genético con datos de un periodo; se eligió programación con restricciones por factibilidad y tiempo de cómputo.}
+  {Sección 1.2.4, pp.~9--10; Tabla 3}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{P-2}{Prioritaria}
+  {La comparación de tiempos no es equitativa: días de trabajo humano contra segundos de cómputo.}
+  {Se redefinió la variable como \textbf{tiempo total de elaboración}: desde la recepción de los insumos hasta el horario listo para publicar, con captura, generación, revisión y ajustes.\newline
+   Se mide en minutos de trabajo efectivo y en días de calendario para ambos métodos.}
+  {Sección 1.5.2; Tabla 4}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{P-3}{Prioritaria}
+  {H0 y H1 dicen ``el tiempo de elaboración y de aulas''; la hipótesis es casi irrefutable.}
+  {\textbf{Antes:} ``El módulo reduce el tiempo de elaboración y de aulas\ldots''\newline
+   \textbf{Después:} ``H1: el tiempo total de elaboración con el sistema es al menos 50\,\% menor que con el proceso manual.''\newline
+   La ausencia de cruces pasó a criterio de verificación.}
+  {Sección 1.5.1, p.~14}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{P-4}{Prioritaria}
+  {Hay una sola observación por condición; no puede hacerse prueba estadística.}
+  {Se tomó como unidad de análisis el horario de cada licenciatura por periodo ($n = 7$) y se definió la prueba de Wilcoxon para datos pareados.}
+  {Sección 1.5.3, p.~15}
+  {\Parcial}
+  {Falta confirmar que las 7 licenciaturas participarán. Se solicitó por oficio el 20/11/2026; el resultado se incorpora en la versión 3.}
+  {Asesor 1}
+
+\observacion{P-5}{Prioritaria}
+  {No hay evidencia de cruces en el proceso actual.}
+  {Se revisaron los horarios publicados de dos periodos: 3 asignaciones dobles de aula y 11 estudiantes que recursan con exámenes simultáneos.}
+  {Sección 1.2, p.~6; Tabla 2}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{P-6}{Prioritaria}
+  {Dos antecedentes se reseñaron a partir del resumen.}
+  {Se obtuvieron los textos completos de Güler et al.\ (2021) y Hansen et al.\ (2025) y se reescribieron sus reseñas.\newline
+   Se eliminó la afirmación sobre lo que esos estudios no incluyen.}
+  {Sección 1.1, pp.~2--3}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{T-1}{Título}
+  {Retirar ``optimización'' y ``solución tecnológica''; la sigla APEX no se explica y coincide con un producto comercial.}
+  {Se cambió el título por el que aparece en los datos de identificación.\newline
+   Se desarrolló la sigla en la primera mención.}
+  {Portada; Sección 1.1, p.~1}
+  {\NoAtendida}
+  {Se aplicó el nuevo título, pero se conserva el nombre APEX para el sistema: así se registró ante la jefatura de carrera. El texto aclara que no tiene relación con el producto comercial.}
+  {Asesor 1 y Asesor 2}
+
+\observacion{A-2}{Antecedentes}
+  {Falta la literatura fundamental del problema de calendarización de exámenes.}
+  {Se incorporaron Carter et al.\ (1996) y Qu et al.\ (2009) en un apartado nuevo sobre el problema y sus conjuntos de prueba.}
+  {Sección 1.1.1, p.~2}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{PL-8}{Planteamiento}
+  {El dato de matrícula es de 2022 y procede de un portal externo.}
+  {Se solicitó la matrícula vigente a Servicios Escolares.}
+  {Sección 1.2, p.~5}
+  {\Pendiente}
+  {Oficio entregado el 18/11/2026, sin respuesta. Se mantiene el dato de 2022 con nota al pie. Fecha compromiso: 05/12/2026.}
+  {Asesor 1}
+
+\observacion{O-1}{Objetivos}
+  {Reordenar: identificar las restricciones antes de medir la línea base; separar los objetivos con dos verbos.}
+  {Se intercambiaron los objetivos 1 y 2.\newline
+   El objetivo 5 se dividió en: 5) comparar los indicadores, y 6) evaluar la aceptación con la escala SUS.}
+  {Sección 1.4.2, p.~12}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{H-1}{Hipótesis}
+  {Error en la redacción de H0 y H1.}
+  {Ver P-3.}
+  {--}
+  {\Atendida}{Misma observación que P-3.}{Asesor 1}
+
+\observacion{E-4}{Ética}
+  {Las listas de inscripción contienen datos personales.}
+  {Se agregó el apartado de consideraciones éticas: se trabajará con identificadores en lugar de nombres, los datos se resguardan cifrados y se eliminan al concluir la tesis.}
+  {Sección 3.6, p.~22}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{R-1}{Referencias}
+  {Apellidos con caracteres perdidos: Baar, Körolu, Yldz.}
+  {Se corrigieron a Ba\c{s}ar, Köro\u{g}lu y Y\i{}ld\i{}z en las referencias y en las citas del texto.}
+  {Referencias, p.~27; citas en 1.1}
+  {\Atendida}{--}{Asesor 1}
+
+\observacion{F-1}{Forma}
+  {La pregunta de investigación inicia con ``£'' en lugar de ``¿''.}
+  {Se cargó el paquete \texttt{fontenc} con la opción T1 en el preámbulo.}
+  {Sección 1.2.5, p.~7}
+  {\Atendida}{--}{Asesor 1}
+\end{matriz}
+
+\ResumenAtencion
+\Firmas
+
+\end{document}
